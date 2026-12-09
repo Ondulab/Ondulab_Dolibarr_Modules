@@ -1,0 +1,39 @@
+# Copyright (C) 2026 Ondulab
+# PayPal Sync - Fichier de langue français
+
+Module610200Name = PayPal Sync
+Module610200Desc = Synchronisation automatique des transactions PayPal via API REST
+
+# Admin
+PaypalSyncSetup = Configuration PayPal Sync
+PaypalSyncAbout = À propos de PayPal Sync
+
+# Sync
+PaypalSyncTitle = Synchronisation PayPal
+PaypalSyncLaunch = Lancer la synchronisation
+PaypalSyncHistory = Historique des synchronisations
+PaypalSyncLastSync = Dernière synchronisation
+PaypalSyncNeverSynced = Jamais synchronisé
+PaypalSyncNoConfig = Module non configuré
+PaypalSyncPeriod = Période à synchroniser
+PaypalSyncStartDate = Date de début
+PaypalSyncEndDate = Date de fin
+PaypalSyncResults = Résultat de la synchronisation
+PaypalSyncFetched = Transactions trouvées sur PayPal
+PaypalSyncImported = Importées dans Dolibarr
+PaypalSyncDuplicates = Doublons ignorés
+PaypalSyncSkipped = Ignorées (statut non valide)
+
+# Transaction fields
+PaypalTransactionId = ID Transaction
+PaypalDate = Date
+PaypalPayer = Payeur
+PaypalType = Type
+PaypalAmount = Montant
+PaypalFee = Frais
+PaypalStatus = Statut
+PaypalSyncedOn = Synchronisé le
+
+# Permissions
+Permission610201 = Lire les transactions PayPal synchronisées
+Permission610202 = Synchroniser les transactions PayPal

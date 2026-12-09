@@ -1,0 +1,244 @@
+# Traduction française du module TOTP 2FA (Gerrett84/dolibarr-totp-2fa 1.5.2).
+# Couvre toutes les clés de en_US et de de_DE (le fichier anglais d'origine est incomplet).
+# Ajout Ondulab 2026, sous la même licence que le module (GPL-3.0-or-later).
+
+# Module
+Module500200Name=TOTP 2FA
+Module500200Desc=Authentification à deux facteurs par TOTP (RFC 6238)
+
+# Permissions
+Permission500201=Administrer les réglages TOTP 2FA
+
+# Menu
+TOTP2FA=TOTP 2FA
+
+# Configuration du module
+ModuleSetup=Configuration du module
+TOTP2FASetup=Configuration TOTP 2FA
+TOTP2FADescription=Authentification à deux facteurs pour renforcer la sécurité
+ModuleIsActive=Le module est actif
+Users2FAEnabled=Utilisateurs avec 2FA activée
+TotalUsers=Utilisateurs au total
+
+# Réglages 2FA
+TwoFactorAuthentication=Authentification à deux facteurs
+TwoFactorAuth=2FA
+Enable2FA=Activer la 2FA
+Disable2FA=Désactiver la 2FA
+2FAEnabled=2FA activée
+2FADisabled=2FA désactivée
+2FAStatus=État de la 2FA
+Enabled=Activé
+Disabled=Désactivé
+
+# Inscription
+SetupYour2FA=Configurez votre authentification à deux facteurs
+ScanQRCode=Scanner le QR code
+ScanQRCodeWithAuthApp=Scannez ce QR code avec votre application d'authentification
+CannotScanQRCode=Impossible de scanner le QR code ?
+ManualEntry=Saisie manuelle
+Secret=Secret
+EnterThisSecretInYourApp=Saisissez ce secret dans votre application d'authentification
+VerifyAndEnable=Vérifier et activer
+
+# QR code
+QRCode=QR code
+DisplayQRCode=Afficher le QR code
+HideQRCode=Masquer le QR code
+
+# Codes
+EnterVerificationCode=Saisissez le code de vérification
+Enter6DigitCode=Saisissez le code à 6 chiffres
+EnterCodeFromApp=Saisissez le code affiché par votre application d'authentification
+VerificationCode=Code de vérification
+Code=Code
+Verify=Vérifier
+VerifyCode=Vérifier le code
+
+# Codes de secours
+BackupCodes=Codes de secours
+BackupCodesGenerated=Codes de secours générés
+DownloadBackupCodes=Télécharger les codes de secours
+SaveBackupCodes=Conservez ces codes en lieu sûr
+BackupCodesInfo=Chaque code ne peut servir qu'une seule fois. Gardez-les précieusement.
+UseBackupCode=Utiliser un code de secours
+BackupCodeUsed=Code de secours utilisé
+RemainingBackupCodes=Codes de secours restants
+
+# Actions
+Continue=Continuer
+RegenerateSecret=Régénérer le secret
+RegenerateBackupCodes=Régénérer les codes de secours
+ConfirmRegenerate=Êtes-vous sûr ? Votre secret actuel ne sera plus valable.
+SecretRegenerated=Le secret a été régénéré
+
+# Messages
+2FAEnabledSuccess=Authentification à deux facteurs activée
+2FADisabledSuccess=Authentification à deux facteurs désactivée
+CodeVerifiedSuccess=Code vérifié
+InvalidCode=Code invalide
+CodeAlreadyUsed=Ce code a déjà été utilisé
+TooManyAttempts=Trop de tentatives échouées. Veuillez patienter avant de réessayer.
+PleaseEnterCode=Veuillez saisir un code
+2FARequired=Authentification à deux facteurs requise
+PleaseEnter2FACode=Veuillez saisir votre code 2FA
+
+# Applications d'authentification
+AuthenticatorApp=Application d'authentification
+CompatibleApps=Applications compatibles
+GoogleAuthenticator=Google Authenticator
+ApplePasswords=Mots de passe Apple (iOS 15+)
+MicrosoftAuthenticator=Microsoft Authenticator
+Authy=Authy
+OtherTOTPApps=Autres applications TOTP (RFC 6238)
+
+# Sécurité
+SecuritySettings=Réglages de sécurité
+EnhancedSecurity=Sécurité renforcée
+ProtectYourAccount=Protégez votre compte
+2FAExplanation=L'authentification à deux facteurs ajoute une protection supplémentaire à votre compte. Après la saisie de votre mot de passe, vous devrez entrer un code à 6 chiffres généré par votre application d'authentification.
+WhyUse2FA=Pourquoi utiliser la 2FA ?
+2FABenefit1=Protège contre le vol de mot de passe
+2FABenefit2=Empêche les accès non autorisés
+2FABenefit3=Répond aux exigences de conformité en matière de sécurité
+2FABenefit4=Simple à configurer et à utiliser
+
+# Erreurs
+Error2FANotEnabled=La 2FA n'est pas activée pour cet utilisateur
+Error2FAAlreadyEnabled=La 2FA est déjà activée
+ErrorGeneratingSecret=Erreur lors de la génération du secret
+ErrorSavingSettings=Erreur lors de l'enregistrement des réglages
+ErrorVerifyingCode=Erreur lors de la vérification du code
+ErrorLoadingSettings=Erreur lors du chargement des réglages
+
+# Aide
+2FAHelp=Aide sur l'authentification à deux facteurs
+HowToSetup2FA=Comment configurer la 2FA ?
+Step1=Étape 1 : installez une application d'authentification
+Step2=Étape 2 : scannez le QR code
+Step3=Étape 3 : saisissez le code à 6 chiffres
+Step4=Étape 4 : conservez vos codes de secours
+WhatIfLosePhone=Et si je perds mon téléphone ?
+UsePrintedBackupCodes=Utilisez l'un de vos codes de secours imprimés
+ContactAdministrator=Contactez votre administrateur pour obtenir de l'aide
+
+# Temps
+RemainingTime=Temps restant
+CodeExpiresIn=Le code expire dans
+Seconds=secondes
+
+# Administration
+ForceUserDisable2FA=Forcer la désactivation de la 2FA pour l'utilisateur (urgence)
+AdminCanDisable2FA=En tant qu'administrateur, vous pouvez désactiver la 2FA d'un utilisateur en cas d'urgence
+ConfirmDisable2FAForUser=Vraiment désactiver la 2FA pour cet utilisateur ?
+2FADisabledByAdmin=La 2FA a été désactivée par l'administrateur
+ViewUser2FAStatus=Voir l'état 2FA des utilisateurs
+
+# Notifications par e-mail
+Email2FAEnabled=Authentification à deux facteurs activée
+Email2FAEnabledSubject=La 2FA a été activée sur votre compte
+Email2FAEnabledBody=Bonjour %s,\n\nl'authentification à deux facteurs vient d'être activée sur votre compte.\n\nSi vous n'êtes pas à l'origine de ce changement, contactez immédiatement votre administrateur.\n\nCordialement
+Email2FADisabled=Authentification à deux facteurs désactivée
+Email2FADisabledSubject=La 2FA a été désactivée sur votre compte
+Email2FADisabledBody=Bonjour %s,\n\nl'authentification à deux facteurs a été désactivée sur votre compte.\n\nSi vous n'êtes pas à l'origine de ce changement, contactez immédiatement votre administrateur.\n\nCordialement
+Email2FAFailedAttempts=Plusieurs échecs 2FA
+Email2FAFailedAttemptsSubject=Avertissement de sécurité : échecs de connexion 2FA
+Email2FAFailedAttemptsBody=Bonjour %s,\n\n%d tentatives de connexion à votre compte ont échoué.\n\nAdresse IP : %s\nDate et heure : %s\n\nSi vous n'êtes pas à l'origine de ces tentatives, changez immédiatement votre mot de passe.\n\nCordialement
+
+# Journal d'activité
+ActivityLog=Journal d'activité
+Activity2FAEnabled=2FA activée
+Activity2FADisabled=2FA désactivée
+Activity2FALoginSuccess=Connexion 2FA réussie
+Activity2FALoginFailed=Connexion 2FA échouée
+ActivityBackupCodeUsed=Code de secours utilisé
+ActivitySecretRegenerated=Secret régénéré
+NoActivityLog=Aucune activité enregistrée
+Filters=Filtres
+IPAddress=Adresse IP
+Details=Détails
+
+# Chiffrement et API
+EncryptionKeyTitle=Chiffrement des secrets 2FA
+EncryptionKeyOk=Clé aléatoire configurée, tous les secrets sont chiffrés en AES-256-GCM.
+EncryptionKeyMissing=Aucune clé dédiée configurée (repli : clé dérivée des identifiants de la base de données). Veuillez générer une clé aléatoire.
+EncryptionLegacySecrets=%s secret(s) encore stocké(s) dans l'ancien format (AES-CBC sans authentification) et à migrer.
+EncryptionMigrateButton=Générer la clé et migrer les secrets
+EncryptionMigrated=Migrés : %s, déjà à jour : %s, en échec : %s
+ApiLoginTitle=Connexion à l'API REST (mot de passe)
+ApiLoginDisabled=La connexion par mot de passe à l'API REST est désactivée. Accès uniquement par clés API personnelles (la 2FA ne peut pas être contournée avec un mot de passe).
+ApiLoginEnabledWarning=Le point d'entrée de connexion de l'API REST (/login) accepte identifiant et mot de passe sans code 2FA et contourne donc l'authentification à deux facteurs.
+ApiLoginDisable=Désactiver la connexion par mot de passe à l'API
+ApiLoginEnable=Réactiver la connexion par mot de passe à l'API
+
+# Appareils de confiance
+TrustedDeviceSettings=Appareils de confiance
+EnableTrustedDevices=Activer les appareils de confiance
+TrustDeviceForDays=Faire confiance à l'appareil pendant
+TrustedDeviceDescription=Si activé, les utilisateurs peuvent marquer leur appareil comme « de confiance ». Pendant le nombre de jours réglé, aucun nouveau code 2FA ne leur est demandé.
+TrustThisDevice=Faire confiance à cet appareil
+ActiveTrustedDevices=Appareils de confiance actifs
+ClearExpired=Supprimer les expirés
+ClearAll=Tout supprimer
+ConfirmClearExpired=Vraiment supprimer tous les appareils de confiance expirés ?
+ConfirmClearAllTrusted=Vraiment supprimer TOUS les appareils de confiance ? Tous les utilisateurs devront à nouveau se vérifier par 2FA.
+ExpiredDevicesCleared=Les appareils expirés ont été supprimés
+AllTrustedDevicesCleared=Tous les appareils de confiance ont été supprimés
+Days=jours
+ValidUntil=Valable jusqu'au
+LastUsed=Dernière utilisation
+Device=Appareil
+DeviceTrusted=Appareil de confiance
+DeviceTrustedInfo=Cet appareil reste de confiance pendant encore %s jours. Saisissez un code pour prolonger.
+Skip=Passer
+SkipAndContinue=Passer
+TrustPeriodRenewed=La période de confiance a été prolongée de %s jours
+EnterCodeToRenew=Saisissez un code pour prolonger la période de confiance
+
+# Gestion des IP
+IPManagement=Gestion des IP
+IPBlocked=Cette adresse IP est bloquée
+IPUnblocked=L'adresse IP a été débloquée
+LoginAttempts=Tentatives de connexion
+IPBlacklist=Liste noire d'IP
+Statistics=Statistiques
+LoginSuccess=Connexion réussie
+Failed2FA=Échec 2FA
+FailedPassword=Mot de passe incorrect
+BlockedAttempt=Tentative bloquée
+BlockIP=Bloquer l'IP
+BlockNewIP=Bloquer une nouvelle IP
+Unblock=Débloquer
+ConfirmBlockIP=Vraiment bloquer cette adresse IP ?
+ConfirmDelete=Vraiment supprimer cette entrée ?
+Duration=Durée
+Permanent=Permanent
+Day=jour
+BlockedBy=Bloquée par
+BlockedOn=Bloquée le
+ExpiresOn=Expire le
+Active=Active
+Inactive=Inactive
+NoBlockedIPs=Aucune IP bloquée
+NoRecordsFound=Aucune entrée trouvée
+Browser=Navigateur
+Type=Type
+Username=Identifiant
+Optional=Facultatif
+Reason=Motif
+Block=Bloquer
+PurgeOlderThan=Purger les entrées antérieures à
+Purge=Purger
+ConfirmPurge=Vraiment supprimer les anciennes entrées ?
+RecordsDeleted=%d entrées supprimées
+RecordDeleted=Entrée supprimée
+LoginStatistics=Statistiques de connexion
+AttemptsToday=Tentatives aujourd'hui
+SuccessfulLoginsToday=Connexions réussies aujourd'hui
+Failed2FAToday=Échecs 2FA aujourd'hui
+BlockedAttemptsToday=Tentatives bloquées aujourd'hui
+ActiveBlockedIPs=IP bloquées actives
+TopFailedIPs7Days=IP avec le plus d'échecs (7 derniers jours)
+FailedAttempts=Tentatives échouées
+MultipleFailedAttempts=Tentatives échouées multiples
+NoFailedAttempts=Aucune tentative échouée

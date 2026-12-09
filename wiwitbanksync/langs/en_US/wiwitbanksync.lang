@@ -1,0 +1,430 @@
+# WiwitBankSync - English language file
+
+# Module
+ModuleWiwitBankSyncName = WiwitBankSync
+ModuleWiwitBankSyncDesc = Enable Banking bank sync (PSD2) and automatic reconciliation
+WiwitBankSyncDescription = Imports your account transactions through Enable Banking (PSD2) and reconciles them with your invoices, orders and payments. Version modified for Ondulab (see doc/CORRECTIFS_LOCAUX.md).
+
+# Menu
+WiwitBankSync = Bank sync
+WiwitBankSyncArea = Bank sync
+Dashboard = Dashboard
+Configuration = Configuration
+PontoSync = Bank sync
+TransactionsToReconcile = Transactions to Reconcile
+
+# Setup
+WiwitBankSyncSetup = WiwitBankSync Setup
+Settings = Settings
+About = About
+BackToModuleList = Back to module list
+
+# Configuration
+
+# Connection
+TestConnection = Test Connection
+ConnectionStatus = Connection Status
+ConnectionSuccessful = Connection successful
+ConnectionFailed = Connection failed
+CredentialsConfigured = Credentials Configured
+CurrentMode = Current Mode
+TokenStatus = Token Status
+Token = Token
+Valid = Valid
+Expired = Expired or Missing
+NoToken = No Token
+ExpiresAt = Expires at
+Configured = Configured
+NotConfigured = Not Configured
+
+# Dashboard
+PontoNotConfigured = Enable Banking is not configured.
+GoToSetup = Go to setup
+QuickActions = Quick Actions
+ViewAccounts = View Accounts
+LinkedAccounts = Linked Bank Accounts
+NoAccountsLinked = No linked bank account. Connect the bank from the Enable Banking setup tab.
+ErrorLoadingAccounts = Error loading accounts
+
+# Accounts
+PontoAccounts = Synced accounts
+AccountName = Account Name
+IBAN = IBAN
+Balance = Balance
+Currency = Currency
+DolibarrAccount = Dolibarr Account
+DolibarrAccountsNotLinked = Dolibarr Accounts Not Linked
+AllAccountsLinked = All bank accounts are already linked
+LinkToPonto = Link to bank
+NoPontoAccountsAvailable = No authorised account. Connect the bank from the Enable Banking setup tab.
+ErrorLoadingPontoAccounts = Error loading accounts
+
+# Bank Account Tab
+PontoAccountID = Account identifier
+Linked = Linked
+NotLinked = Not Linked
+LastSync = Last Synchronization
+Never = Never
+SyncNow = Sync Now
+Unlink = Unlink
+LinkPontoAccount = Link an authorised account
+LinkAccount = Link Account
+IBANMatch = IBAN matches
+PontoAccountLinked = Account linked
+PontoAccountUnlinked = Account unlinked
+NoPontoAccountLinked = No authorised account linked to this bank account
+SyncPonto = Sync bank
+
+# Sync
+SyncCompleted = Synchronization completed: %s transactions imported, %s auto-reconciled
+SyncAllAccounts = Sync All Accounts
+SyncAllCompleted = Synchronization completed: %s accounts synced, %s transactions imported, %s auto-reconciled
+FetchAllTransactions = Check transactions
+FetchAllCompleted = Check completed: %s accounts checked, %s transactions imported, %s auto-reconciled
+
+# Transactions
+RecentTransactions = Recent Transactions
+NoUnreconciledTransactions = No unreconciled transactions
+NoTransactionsToReconcile = No transactions to reconcile
+ViewAllTransactions = View All Transactions
+TransactionInfo = Transaction Information
+PontoTransactionID = Transaction identifier
+CustomerPayment = Customer Payment (Incoming)
+SupplierPayment = Supplier Payment (Outgoing)
+CustomerInvoice = Customer Invoice
+SupplierInvoice = Supplier Invoice
+Type = Type
+
+# Reconciliation
+Reconcile = Reconcile
+ManualReconciliation = Manual Reconciliation
+MatchingInvoices = Matching Invoices (same amount)
+SearchInvoice = Search Invoice
+NoInvoiceFound = No matching invoice found
+EnterSearchCriteria = Enter a reference or third party name to search
+ReconciliationDone = Reconciliation completed successfully
+IgnoreTransaction = Ignore this Transaction
+CreateVariousPayment = Various Payment (OD)
+TransactionIgnored = Transaction marked as ignored
+TransactionsIgnored = %s transactions marked as ignored
+ConfirmIgnore = Are you sure you want to ignore this transaction?
+Ignore = Ignore
+
+# Status
+Pending = Pending
+Auto = Auto-reconciled
+Manual = Manually reconciled
+Ignored = Ignored
+Status = Status
+
+# About page
+ModuleName = Module Name
+Version = Version
+Author = Author
+Description = Description
+Features = Features
+FeatureConnect = Account access through Enable Banking (PSD2, 180-day consent)
+FeatureAccounts = View all your linked bank accounts
+FeatureTransactions = Transaction import, automatic reconciliation and unreconcile
+
+# Errors
+ErrorFieldRequired = Field '%s' is required
+Error = Error
+TransactionNotFound = Transaction not found
+TransactionAlreadyProcessed = Transaction has already been processed
+
+# Common
+Yes = Yes
+No = No
+Save = Save
+Back = Back
+Search = Search
+All = All
+Date = Date
+Label = Label
+Amount = Amount
+Reference = Reference
+ThirdParty = Third Party
+Ref = Reference
+AmountTTC = Amount (Tax Inc.)
+Remain = Remaining
+Action = Action
+Actions = Actions
+SupplierRef = Supplier Reference
+BankAccount = Bank Account
+Counterpart = Counterpart
+RemittanceInfo = Remittance Information
+AccountingCode = Accounting Code
+IgnoreSelected = Ignore Selected
+Processed = Processed
+Reconciled = Reconciled
+Create = Create
+NoAccountingCodeFound = No accounting codes found. Please configure your chart of accounts.
+Selected = Selection
+ReconcileSelected = Reconcile Selected
+NoInvoiceSelected = No invoice selected
+Invoices = invoices
+AddToSelection = Add to selection
+DeleteAll = Delete all
+Total = Total
+
+# Automatic Rules (v1.1)
+AutomaticRules = Automatic Rules
+NewRule = New Rule
+EditRule = Edit Rule
+Rule = Rule
+Rules = Rules
+RuleCreated = Rule created successfully
+RuleUpdated = Rule updated successfully
+RuleDeleted = Rule deleted successfully
+NoRulesDefined = No automatic rules defined
+ConfirmDeleteRule = Are you sure you want to delete this rule?
+Conditions = Conditions
+ActionType = Action Type
+Priority = Priority
+AutoExecute = Auto-execute
+AutoExecuteHelp = When enabled, the action will be executed automatically during synchronization
+LowerIsHigherPriority = Lower values = higher priority
+UsePercentAsWildcard = Use % as wildcard
+IBANPattern = IBAN Pattern
+NamePattern = Name Pattern
+LabelPattern = Label Pattern
+AmountRange = Amount Range
+Direction = Direction
+Credit = Credit
+Debit = Debit
+NoCondition = No condition (matches all)
+LabelOverride = Label Override
+
+# Action types
+VariousPayment = Various Payment (OD)
+CreateCustomerInvoice = Create Customer Invoice
+CreateSupplierInvoice = Create Supplier Invoice
+IgnoreTransaction = Ignore Transaction
+InternalTransfer = Internal Transfer
+ManualInternalTransfer = Manual internal transfer
+ManualInternalTransferDesc = Select the destination/source bank account to create an internal transfer
+
+# Fiscal Reconciliation (v1.1)
+FiscalObligations = Fiscal Obligations
+Salaries = Salaries
+SocialContributions = Social Contributions
+VAT = VAT
+
+# Quick Invoice Creation (v1.1)
+CreateCustomerInvoiceAndPayment = Create Customer Invoice + Payment
+CreateSupplierInvoiceAndPayment = Create Supplier Invoice + Payment
+CreateInvoiceAndPayment = Create Invoice + Payment
+InvoiceCreatedAndPaid = Invoice created and paid successfully
+VATRate = VAT Rate
+
+# Internal Transfers (v1.1)
+InternalTransfers = Internal Transfers
+InternalTransferDetected = Internal Transfer Detected
+MatchingTransaction = Matching Transaction
+LinkAsInternalTransfer = Link as Internal Transfer
+InternalTransferCreated = Internal transfer created successfully
+DetectInternalTransfers = Detect Internal Transfers
+NoInternalTransfersDetected = No internal transfers detected
+ConfirmLinkTransfer = Are you sure you want to link these two transactions as an internal transfer?
+
+# Apply Rules (v1.1)
+ApplyRules = Apply Rules
+ApplyRulesToAll = Apply Rules to All
+RulesApplied = Rules applied: %s matched, %s executed
+
+# Status additions
+Salary = Salary
+SocialContribution = Social Contribution
+
+# Matching methods configuration
+MatchingMethods = Matching Methods
+MatchingMethodsHelp = <b>ON</b> = Auto-reconcile when this method finds a match<br><b>OFF</b> = Suggestion only (manual validation required)
+MatchMethodOGM = Payment Communication
+MatchMethodOGMDescFull = Customers: Belgian OGM (+++xxx/xxxx/xxxxx+++)<br>Suppliers: requested communication (extrafield wiwit_structured_ref)
+MatchMethodOGMDescSupplierOnly = Suppliers: requested payment communication (extrafield wiwit_structured_ref)<br><em>Customers: Enable "Structured communication" in Setup > Invoices</em>
+MatchMethodReference = Invoice Reference in Label
+MatchMethodReferenceDesc = Search for invoice number (ref or ref_supplier) in transaction label
+MatchMethodIBANAmount = IBAN + Exact Amount
+MatchMethodIBANAmountDesc = Match by third party IBAN + exact unpaid invoice amount
+Reliability = Reliability
+
+# Permissions
+RedetectMatches = Re-detect matches
+MatchDetectionDone = Match detection completed
+PermissionDenied = Permission denied
+IgnoreTransactionHelp = This transaction will be marked as ignored and will no longer be suggested for reconciliation
+ConfirmIgnoreTransaction = Are you sure you want to ignore this transaction?
+
+# Reconciliation Settings
+ReconciliationSettings = Reconciliation Settings
+AutoReconcileMode = Auto-reconcile Mode
+AutoReconcileModeHelp = Defines if the system should auto-reconcile or suggest matches
+SemiAutomatic = Semi-automatic
+SemiAutomaticDesc = Suggests matches, you validate with one click
+FullAutomatic = Full Automatic
+FullAutomaticDesc = Auto-reconciles (OGM or IBAN + exact amount)
+
+# Suggestions
+SuggestedMatch = Suggested Match
+AcceptSuggestion = Accept
+MatchByOGM = Structured Communication (OGM)
+MatchByIBANAmount = IBAN + Exact Amount
+MatchByAmount = Exact Amount
+NoSuggestion = No suggestion
+SuggestionAccepted = Suggestion accepted and reconciled
+
+# Auth mode (v1.3 - Ponto Connect support)
+AuthMode = Authentication Mode
+AddBankAccounts = Add bank accounts
+DeletePontoAccount = Remove the account
+ConfirmDeletePontoAccount = Remove this account from Enable Banking? The Dolibarr account will be unlinked.
+PontoAccountDeleted = Account removed
+ErrorDeletingPontoAccount = Error removing the account
+ReconnectBank = Reconnect
+
+# Subscription (v1.4)
+PaymentMethodUpdated = Your payment method has been updated successfully.
+PerfectMatch = Perfect match!
+Excess = Excess
+
+# Thirdparty Matching (v1.6)
+BankSyncMatching = BankSync Matching
+MatchingCriteria = Automatic Matching Criteria
+AddMatchCriteria = Add matching criteria
+MatchTypeIBAN = IBAN
+MatchTypeName = Counterpart Name
+MatchTypeCreditorId = SEPA Creditor ID
+MatchValue = Value
+MatchSource = Source
+MatchSourceManual = Manual
+MatchSourceAuto = Auto-learned
+RecentMatchedTransactions = Recent Matched Transactions
+NoBankSyncTransactions = No matched transactions found
+NoMatchingCriteria = No matching criteria configured
+ConfirmDeleteMatch = Are you sure you want to delete this matching criteria?
+MatchCriteriaAdded = Matching criteria added
+MatchCriteriaDeleted = Matching criteria deleted
+MatchCriteriaExists = This matching criteria already exists
+ThirdPartyBankAccounts = Bank Accounts
+UnpaidInvoicesOfThirdParty = Unpaid invoices of %s
+AutoReconcile = Auto-reconcile
+AutoReconcileEnabled = Auto-reconcile enabled
+AutoReconcileDisabled = Auto-reconcile disabled
+MatchByReferenceTruncated = Supplier reference truncated by the bank, amount and date confirmed
+MatchByIBANAmount = Third party matched by IBAN, unpaid invoice with the same amount
+MatchByCreditorAmount = Third party matched by SEPA creditor id, unpaid invoice with the same amount
+MatchByNameAmount = Third party matched by its name in the label, unpaid invoice with the same amount
+ReconciledExistingBankLine = existing bank entry
+Maintenance = Maintenance
+FetchAllTransactionsDesc = Re-reads every transaction the bank still provides (last 89 days). Already imported transactions are skipped.
+MatchByRule = Matched by rule
+
+# Unreconcile
+Unreconcile = Unreconcile
+UnreconcileDone = Reconciliation cancelled successfully. The transaction is back to pending.
+UnreconcileFailed = Unable to unreconcile this transaction.
+UnreconcileHelp = Undo reconciliation: deletes the linked Dolibarr payment and puts the transaction back to reconcile.
+ConfirmUnreconcile = Are you sure you want to cancel this reconciliation? The Dolibarr payment will be deleted and the transaction will become pending again.
+ConfirmUnreconcileTransfer = Are you sure you want to undo this internal transfer? Both bank entries (source and destination) will be deleted and the transactions will be back to reconcile.
+
+# Unignore (restore an ignored transaction)
+Unignore = Restore
+UnignoreTransaction = Restore transaction
+UnignoreHelp = Restore the transaction: puts it back to "Pending" so it can be reconciled again.
+ConfirmUnignore = Are you sure you want to restore this transaction? It will be removed from the ignored list and become pending again.
+TransactionUnignored = Transaction restored and set back to pending
+UnignoreFailed = Failed to restore the transaction
+
+# Enable Banking
+EnableBankingAccounts = Enable Banking accounts
+EnableBankingActiveNotice = Enable Banking is the active provider. Bank connection and accounts: <a href="%s">Enable Banking tab</a>. The reconciliation settings below apply to imported transactions.
+EbIntro = Enable Banking reads transactions directly from the bank (PSD2, restricted mode, free for your own accounts). They land in "Transactions to reconcile".
+EbCallbackToDeclare = Redirect URL to declare in the Enable Banking application:
+EbApplication = Provider and Enable Banking application
+EbAppId = Application ID
+EbAppIdHelp = UUID shown in the Enable Banking Control Panel (= name of the .pem file)
+EbKeyPath = Private key file
+EbKeyPathHelp = Absolute path outside the web root. The key is never stored in the database.
+EbKeyReadable = readable
+EbKeyMissing = not found
+EbInvalidAppId = Invalid application ID (UUID expected)
+EbKeyInWebRoot = The private key must be outside the Dolibarr web root
+EbConsent = Bank consent
+EbBusinessAccounts = Business accounts
+EbPersonalAccounts = Personal accounts
+EbConnectBank = Connect / renew %s
+EbConnectFailed = Unable to start the connection:
+EbBankRefused = The bank refused or cancelled the connection:
+EbStateMismatch = Unrecognised bank return (session expired?). Start the connection again.
+EbSessionFailed = Unable to create the session:
+EbAccountsAuthorized = %s account(s) authorised. Link them to your Dolibarr accounts below.
+EbConsentExpired = consent expired on %s, reconnect the bank
+EbConsentExpiresSoon = consent to renew before %s (%s days)
+EbConsentUntil = Consent until
+EbNoAccount = No authorised account. Start the connection above.
+EbResumeFrom = Resume from
+EbBankHistory = bank history (89 days)
+EbAccountLinked = Account linked. The first sync resumes after the last date imported by Ponto.
+EbAccountAlreadyLinked = This Enable Banking account is already linked to another Dolibarr account
+EbAccountRemoved = Account removed from Enable Banking
+EbConfirmRemove = Remove this account from Enable Banking? The bank will have to be reconnected to sync it again.
+EbStillOnPonto = Dolibarr accounts still linked to Ponto
+EbStillOnPontoHelp = These accounts still carry an identifier from the former Ponto provider and no longer sync. Link them to an Enable Banking account above or unlink them.
+EbPontoKeyTitle = Ponto leftovers
+EbPontoKeyHelp = Settings from the former Ponto provider (Wiwit relay key, mode, hourly job) are still stored. They are no longer used: delete them.
+EbPontoKeyDelete = Delete Ponto settings
+EbPontoKeyConfirm = Permanently delete the Wiwit API key and Ponto settings?
+EbPontoKeyDeleted = Ponto settings deleted
+
+# PayPal
+PpIntro = The PayPal account goes through the same reconciliation as the bank. Each transaction gives its gross amount and, separately, its PayPal fees. Only transactions in the currency of the Dolibarr account are imported: a foreign-currency payment arrives through its conversion, labelled with the counterparty and subject of the payment.
+PpCredentials = API credentials (developer.paypal.com, app with the "Transaction Search" permission)
+PpSecretKept = saved (leave empty to keep it)
+PpImportCredentials = Reuse the PayPal Sync credentials
+PpCredentialsImported = PayPal Sync credentials reused
+PpConnectionOk = PayPal connection OK: %s
+PpAccount = PayPal account
+PpAccountUnknown = Unknown account number: save the credentials then "Test Connection".
+PpAccountNumber = PayPal account
+PpFromDate = from
+PpLinkHelp = Empty date: resume at the day of the last transaction posted by PayPal Sync (otherwise by Ponto). Transactions already posted by PayPal Sync are never imported again, and the PayPal Sync scheduled job is stopped.
+PpAccountLinked = PayPal account linked. The PayPal Sync scheduled job is stopped.
+PpHistoryDays = last %s days
+PpFees = PayPal fees
+PpFeesHelp = Fees arrive as "Frais PayPal …" transactions. An automatic rule books them as an expense.
+PpFeeRuleExists = Fee rule:
+PpCreateFeeRule = Create the fee rule
+PpFeeRuleCreated = PayPal fee rule created
+PpFeeRuleLabel = PayPal fees
+PpFeeRuleDescription = Fees charged by PayPal on each transaction, booked as an expense
+PpPaypalSyncStillEnabled = The PayPal Sync module is still enabled. Its scheduled job is stopped, but its "Synchronize" button would post the same transactions a second time: disable the module (its history stays in the database).
+PpSyncNow = Synchronize PayPal
+
+# Stripe
+StIntro = The Stripe balance goes through the same reconciliation as the bank. Each payment gives its gross amount and, separately, its Stripe fees. Payouts to the bank become internal transfers with the receiving account.
+StCredentials = API key (dashboard.stripe.com › Developers › API keys › restricted key)
+StApiKey = Restricted key
+StApiKeyHelp = Read-only restricted key: "Balance" (required), "Charges", "Payouts" and "Checkout Sessions" (customer name, payout details, product sold). It is stored encrypted.
+StKeyInvalid = This is not a Stripe key (rk_live_…, rk_test_…, sk_…)
+StSecretKeyWarning = Full secret key saved: it can also charge and refund. Prefer a read-only restricted key.
+StPayoutAccount = Account receiving payouts
+StPayoutAuto = Automatic
+StPayoutAutoIs = (currently %s)
+StPayoutHelp = Automatic: the only bank account synced by Enable Banking. Stripe payouts carry its IBAN so they match their arrival.
+StConnectionOk = Stripe connection OK: %s, balance %s
+StMissingPermissions = Read permissions missing from the key: %s. Transactions still arrive, with less detailed labels.
+StAccount = Dolibarr account
+StAllHistory = whole history
+StCreateAccount = Create the bank account and link it
+StCreateAccountHelp = Creates a Dolibarr bank account "Stripe" (same journal as PayPal) and, if missing, the accounting account. Empty date: the whole Stripe history is imported, so the Dolibarr balance starts at the Stripe balance.
+StOrLinkExisting = or link an existing account:
+StAccountComment = Stripe balance, synced by WiwitBankSync
+StAccountCreated = Account %s created and linked to Stripe
+StAccountLinked = Stripe account linked
+StFees = Stripe fees
+StFeesHelp = Fees arrive as "Frais Stripe …" transactions (fee on each payment, dispute fees, fees billed by Stripe). An automatic rule books them as an expense.
+StFeeRuleCreated = Stripe fee rule created
+StFeeRuleLabel = Stripe fees
+StFeeRuleDescription = Fees charged by Stripe, booked as an expense
+StSyncNow = Synchronize Stripe

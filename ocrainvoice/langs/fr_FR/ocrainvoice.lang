@@ -1,0 +1,46 @@
+# Module OCR AI Invoice - Fichier de langue FR
+
+# Module
+Module610100Name = OCR AI Invoice
+Module610100Desc = Import automatise de factures fournisseur par OCR IA (Anthropic Claude)
+
+# Menu
+OcrAiInvoiceImport = Import facture par OCR IA
+
+# Admin
+OcrAiInvoiceSetup = Configuration OCR AI Invoice
+OcrAiInvoiceAbout = A propos de OCR AI Invoice
+OcrAiAnthropicApiKey = Cle API Anthropic
+OcrAiAnthropicApiKeyDesc = Votre cle API Anthropic (commence par sk-ant-...)
+OcrAiAnthropicModel = Modele Claude
+OcrAiAnthropicModelDesc = Modele Claude a utiliser pour l'analyse
+OcrAiAutoCreateSupplier = Creation automatique fournisseur
+OcrAiAutoCreateSupplierDesc = Creer automatiquement le fournisseur si non trouve
+OcrAiImportLines = Importer les lignes detaillees
+OcrAiImportLinesDesc = Importer les lignes individuelles de la facture (si detectees)
+OcrAiDefaultProduct = Produit par defaut
+OcrAiDefaultProductDesc = Produit/Service a utiliser par defaut pour les lignes sans correspondance
+
+# Import type
+OcrAiImportType = Type d'import
+OcrAiImportAs = Importer comme
+OcrAiImportAsInvoice = Facture fournisseur
+OcrAiImportAsExpense = Note de frais
+
+# Import page
+OcrAiInvoiceDefaultLineLabel = Ligne importee par OCR AI
+
+# Results
+OcrAiInvoiceCreated = Facture %s creee avec succes : %s
+OcrAiCreditNoteCreated = Avoir %s cree avec succes : %s
+OcrAiInvoiceDuplicate = Facture en doublon : ref %s existe deja : %s
+
+# List
+OcrAiInvoiceLogList = Historique des imports OCR
+OcrAiDateImport = Date import
+OcrAiFilename = Fichier
+OcrAiSupplierName = Fournisseur
+OcrAiInvoiceRef = Ref. facture
+OcrAiAmountTotal = Montant TTC
+OcrAiStatus = Statut
+OcrAiMessage = Message

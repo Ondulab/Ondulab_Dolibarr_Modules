@@ -1,0 +1,113 @@
+# Copyright (C) 2026 Ondulab — Module Roadmap pour Dolibarr
+# Language file: fr_FR
+
+Module501000Name=Roadmap Produit
+Module501000Desc=Roadmap de produit — Gantt, Kanban, Phases, Work Items, Tasks, Risques
+
+# ── Général ────────────────────────────────────────────────────────────
+Roadmap=Roadmap
+Roadmaps=Roadmaps
+NewRoadmap=Nouvelle roadmap
+ListeRoadmaps=Liste des roadmaps
+NouvelleRoadmap=Nouvelle roadmap
+RoadmapRef=Référence
+RoadmapLabel=Titre de la roadmap
+RoadmapProduct=Produit associé
+RoadmapTimeline=Période
+RoadmapTimelineStart=Début (AAAA-MM)
+RoadmapTimelineEnd=Fin (AAAA-MM)
+RoadmapDescription=Description
+RoadmapStatus=Statut
+
+# ── Statuts ────────────────────────────────────────────────────────────
+RoadmapDraft=Brouillon
+RoadmapActive=Active
+RoadmapArchived=Archivée
+
+# ── Phases / Streams ───────────────────────────────────────────────────
+Phase=Stream / Phase
+Phases=Streams / Phases
+PhaseLabel=Nom du stream
+PhaseColor=Couleur
+PhaseStart=Début
+PhaseEnd=Fin
+AddPhase=Ajouter un stream
+DeletePhase=Supprimer le stream
+
+# ── Work Items ─────────────────────────────────────────────────────────
+WorkItem=Work Item
+WorkItems=Work Items
+WorkItemLabel=Nom du work item
+AddWorkItem=Ajouter un work item
+DeleteWorkItem=Supprimer le work item
+
+# ── Tasks ──────────────────────────────────────────────────────────────
+Task=Tâche
+Tasks=Tâches
+TaskLabel=Nom de la tâche
+TaskType=Type
+TaskProgress=Avancement
+TaskStatus=Statut
+TaskNotes=Notes
+AddTask=Ajouter une tâche
+DeleteTask=Supprimer la tâche
+TaskTypetask=Task
+TaskTypebug=Bug
+TaskTypespike=Spike
+TaskTypeimprovement=Amélioration
+
+# ── Statuts de tâche ───────────────────────────────────────────────────
+StatusTodo=À faire
+StatusInProgress=En cours
+StatusDone=Terminé
+StatusBlocked=Bloqué
+
+# ── Risques ────────────────────────────────────────────────────────────
+Risk=Risque
+Risks=Risques
+RiskLabel=Description du risque
+RiskProbability=Probabilité
+RiskImpact=Impact
+RiskStatus=Statut
+RiskMitigation=Mitigation / Plan B
+AddRisk=Ajouter un risque
+DeleteRisk=Supprimer le risque
+RiskProblow=Faible
+RiskProbmedium=Moyen
+RiskProbhigh=Élevé
+RiskStatusopen=Ouvert
+RiskStatusclosed=Fermé
+
+# ── Vues ───────────────────────────────────────────────────────────────
+ViewList=Liste
+ViewKanban=Kanban
+ViewGantt=Gantt
+GlobalProgress=Progression globale
+TimelineGantt=Timeline Gantt
+RiskRegister=Registre des Risques
+
+# ── Actions ────────────────────────────────────────────────────────────
+Save=Sauvegarder
+SavedOnServer=Sauvegardé sur le serveur
+ErrorSave=Erreur lors de la sauvegarde
+ExportJSON=Export JSON
+ImportJSON=Import JSON
+ImportFromIntranet=Importer depuis l'intranet
+
+# ── Messages ───────────────────────────────────────────────────────────
+RoadmapCreated=Roadmap créée avec succès
+RoadmapUpdated=Roadmap mise à jour
+RoadmapDeleted=Roadmap supprimée
+ConfirmDeleteRoadmap=Êtes-vous sûr de vouloir supprimer cette roadmap et toutes ses données ?
+NoRoadmapFound=Aucune roadmap trouvée
+CreateFirstRoadmap=Créer votre première roadmap
+
+# ── Onglets ────────────────────────────────────────────────────────────
+TabRoadmap=Roadmap
+TabPRD=PRD
+TabNotes=Notes
+TabFiles=Fichiers
+
+# ── Admin ──────────────────────────────────────────────────────────────
+RoadmapSetup=Configuration du module Roadmap
+RoadmapSetupPage=Paramètres Roadmap

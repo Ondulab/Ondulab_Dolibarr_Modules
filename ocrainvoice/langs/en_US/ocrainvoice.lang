@@ -1,0 +1,20 @@
+# Copyright (C) 2024-2026 Ondulab
+# English language file for OCR AI Invoice module
+
+Module610100Name = OCR AI Invoice
+Module610100Desc = Automated supplier invoice import via AI OCR (Anthropic Claude)
+OcrAiInvoice = OCR AI Invoice
+OcrAiInvoiceSetup = OCR AI Invoice Setup
+OcrAiAnthropicApiKey = Anthropic API Key
+OcrAiAnthropicModel = Claude Model
+OcrAiAutoCreateSupplier = Auto-create supplier
+OcrAiImportLines = Import detail lines
+OcrAiDefaultProduct = Default Product/Service
+OcrAiInvoiceImport = AI OCR Invoice Import
+OcrAiInvoiceCreated = Invoice %s created successfully: %s
+OcrAiCreditNoteCreated = Credit note %s created successfully: %s
+OcrAiInvoiceDuplicate = Duplicate invoice (ref. %s): %s
+OcrAiInvoiceDefaultLineLabel = See detail on attached document
+Permission610101 = Read OCR AI imports
+Permission610102 = Create/modify OCR AI imports
+Permission610103 = Delete OCR AI imports

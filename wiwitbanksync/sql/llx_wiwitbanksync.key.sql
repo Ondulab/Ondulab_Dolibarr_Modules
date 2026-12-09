@@ -1,0 +1,2 @@
+-- WiwitBankSync module - Key/index SQL
+-- No indexes required (using extrafields)

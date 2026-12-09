@@ -1,0 +1,161 @@
+# Module WebsiteNews — traductions FR
+Module610300Name=Actualités du site
+Module610300Desc=Gestion des actualités et de la galerie du site ondulab.com
+
+SiteNews=Actualités du site
+SiteNewsList=Toutes les actualités
+SiteNewsNew=Nouvelle actualité
+SiteNewsSeedHistory=Reprendre l'historique du site (8 actus)
+SiteNewsEdit=Modifier l'actualité
+SiteNewsSetupPage=Configuration — Actualités du site
+
+SiteNewsListHelp=Chaque enregistrement met à jour automatiquement la page Actualités du site ondulab.com. Une actualité en « Brouillon » n'apparaît pas sur le site.
+SiteNewsJsonTarget=Fichier publié
+SiteNewsLastPublish=dernière publication le
+SiteNewsNeverPublished=jamais publié — cliquez sur « Republier le site »
+SiteNewsRootMissing=Attention : la racine du site (%s) est introuvable. Vérifiez la configuration du module.
+SiteNewsEmpty=Aucune actualité pour le moment. Cliquez sur « Nouvelle actualité » pour commencer.
+
+SiteNewsRepublish=Republier le site
+SiteNewsViewSite=Voir la page sur le site ↗
+SiteNewsPublished=Actualités publiées dans %s
+SiteNewsDeleted=Actualité supprimée (site mis à jour)
+SiteNewsNowOnline=Actualité mise en ligne
+SiteNewsNowDraft=Actualité repassée en brouillon
+SiteNewsTogglePublish=Cliquer pour publier / dépublier
+SiteNewsOnline=En ligne
+SiteNewsDraft=Brouillon
+SiteNewsConfirmDelete=Supprimer définitivement cette actualité ? Elle disparaîtra du site.
+SiteNewsSavedAndPublished=Actualité enregistrée — le site a été mis à jour.
+SiteNewsSavedButPublishFailed=Actualité enregistrée, mais la publication sur le site a échoué : %s
+SiteNewsNoEnglish=Pas de version anglaise : le français sera affiché
+SiteNewsFallbackFr=(reprend le français)
+SiteNewsAuto=(automatique selon le statut)
+
+SiteNewsColTitle=Titre
+SiteNewsColCategory=Catégorie
+SiteNewsColStatus=Badge
+SiteNewsColDate=Date affichée
+SiteNewsColFeatured=À la une
+SiteNewsColPublished=État
+SiteNewsColImage=Image
+SiteNewsColActions=Actions
+
+SiteNewsSectionContent=Contenu
+SiteNewsSectionMeta=Classement
+SiteNewsSectionDates=Dates
+SiteNewsSectionImage=Image
+SiteNewsSectionLink=Lien « En savoir plus »
+SiteNewsSectionPublish=Publication
+
+SiteNewsFieldTitle=Titre
+SiteNewsFieldTitlePlaceholder=ex : Tutti - Résidence à Marciac
+SiteNewsOptionalEn=optionnel — sinon le français est affiché
+SiteNewsHelpEnFallback=La version anglaise est optionnelle : si elle est vide, le texte français est affiché sur le site en anglais.
+SiteNewsFieldBody=Description
+SiteNewsHelpBody=Le texte de la tuile (2 à 4 phrases). Pas de mise en forme nécessaire.
+SiteNewsFieldCategory=Catégorie
+SiteNewsFieldCategoryCustomFr=Libellé français, ex : Concert
+SiteNewsFieldCategoryCustomEn=Libellé anglais, ex : Concert
+SiteNewsFieldStatus=Statut
+SiteNewsHelpStatus=Détermine le filtre dans lequel l'actualité apparaît (À venir / En cours / Réalisations) et le badge par défaut.
+SiteNewsFieldBadge=Badge personnalisé
+SiteNewsFieldBadgePlaceholder=ex : Programmation, Distinction… (sinon automatique)
+SiteNewsHelpBadge=Petit texte affiché sur l'image. Laissez vide pour utiliser le badge automatique (À venir / En cours / Réalisé).
+SiteNewsFieldFeatured=À la une
+SiteNewsFieldFeaturedLabel=Mettre cette actualité en grand format en haut de la page
+SiteNewsHelpFeatured=Une seule actualité peut être à la une : cocher ici retire automatiquement l'ancienne.
+SiteNewsFieldDates=Dates de l'événement
+SiteNewsFieldDateStart=Début
+SiteNewsFieldDateEnd=Fin (optionnelle)
+SiteNewsHelpDates=Utilisées pour le tri et pour générer le texte de date. La date de fin est facultative (événement d'un jour).
+SiteNewsFieldDateDisplay=Texte de date personnalisé
+SiteNewsFieldDateDisplayPlaceholder=ex : Septembre 2025 – Juillet 2026 (sinon automatique)
+SiteNewsHelpDateDisplay=Laissez vide pour un texte généré automatiquement à partir des dates ci-dessus (ex : « 22 juin – 4 juillet 2026 »).
+SiteNewsFieldImage=Image de la tuile
+SiteNewsImageReco=Recommandation : image horizontale 16:9, 1600 × 900 px (minimum 800 px de large).
+SiteNewsImageRecoDetail=Formats acceptés : JPG, PNG, WebP (max 12 Mo). L'image est automatiquement redimensionnée et compressée pour le web — inutile de la préparer.
+SiteNewsCurrentImage=Image actuelle
+SiteNewsFieldImageAlt=Description de l'image (accessibilité)
+SiteNewsHelpImageAlt=Courte description de ce que montre l'image, lue par les lecteurs d'écran. Si vide, le titre est utilisé.
+SiteNewsFieldLinkUrl=Adresse du lien
+SiteNewsHelpLinkUrl=Facultatif. Si renseigné, la tuile devient cliquable et un lien « En savoir plus → » apparaît. Collez l'adresse complète (https://…).
+SiteNewsFieldLinkLabel=Texte du lien
+SiteNewsHelpLinkLabel=Laissez vide pour « En savoir plus → ». Exemple d'alternative : « Voir la vidéo → ».
+SiteNewsFieldPosition=Ordre d'affichage
+SiteNewsHelpPosition=Les actualités sont triées par ordre croissant (0 en premier), puis par date décroissante. Laissez 0 pour que la nouvelle actualité apparaisse en tête.
+SiteNewsFieldPublished=État
+SiteNewsFieldPublishedLabel=Publier sur le site (décoché = brouillon invisible)
+SiteNewsHelpPublished=L'enregistrement met à jour le site immédiatement. Un brouillon est conservé dans Dolibarr mais n'apparaît pas sur le site.
+
+SiteNewsErrTitleRequired=Le titre français est obligatoire.
+SiteNewsErrBadUrl=L'adresse du lien doit commencer par http:// ou https://
+
+SiteNewsSectionAlbum=Galerie
+SiteNewsFieldAlbum=Album lié
+SiteNewsFieldAlbumNone=— Aucun album —
+SiteNewsAlbumCreateLink=Créer un album
+SiteNewsHelpAlbum=Facultatif. Si un album publié est choisi, la tuile de l'actualité affiche un lien « Voir la galerie → » vers ses photos et vidéos.
+SiteNewsAlbumDraftWarning=le lien n'apparaîtra sur le site qu'une fois l'album publié
+
+# ── Albums de la galerie ──
+SiteAlbums=Albums de la galerie
+SiteAlbumNew=Nouvel album
+SiteAlbumEdit=Modifier l'album
+SiteAlbumSeedHistory=Reprendre la galerie du site (5 albums)
+SiteAlbumListHelp=Chaque enregistrement met à jour automatiquement la page Galerie du site ondulab.com. Un album en « Brouillon » n'apparaît pas sur le site.
+SiteAlbumEmpty=Aucun album pour le moment. Cliquez sur « Nouvel album » pour commencer.
+SiteAlbumDeleted=Album supprimé (site mis à jour)
+SiteAlbumPublished=Galerie publiée dans %s
+SiteAlbumNowOnline=Album mis en ligne
+SiteAlbumNowDraft=Album repassé en brouillon
+SiteAlbumConfirmDelete=Supprimer définitivement cet album et tous ses médias ? Il disparaîtra du site.
+SiteAlbumSavedAndPublished=Enregistré — le site a été mis à jour.
+SiteAlbumViewOnSite=Voir l'album sur le site ↗
+SiteAlbumDirectLink=Lien direct
+
+SiteAlbumColTitle=Titre
+SiteAlbumColMediaCount=Médias
+SiteAlbumColListed=Dans la galerie
+SiteAlbumColCover=Couverture
+SiteAlbumUnlisted=non répertorié
+SiteAlbumUnlistedHint=Accessible uniquement par lien direct (depuis l'actualité liée par exemple), absent de la page Galerie.
+
+SiteAlbumFieldTitle=Titre de l'album
+SiteAlbumFieldTitlePlaceholder=ex : Résidence à Marciac — coulisses
+SiteAlbumFieldDescr=Description courte
+SiteAlbumHelpDescr=Une ou deux phrases affichées en tête de l'album sur le site. Facultative.
+SiteAlbumFieldCover=Image de couverture
+SiteAlbumHelpCover=Facultative : si vide, la première photo de l'album est utilisée. Formats JPG, PNG, WebP — redimensionnée automatiquement.
+SiteAlbumFieldListed=Visible dans la galerie
+SiteAlbumFieldListedLabel=Afficher cet album dans les filtres de la page Galerie
+SiteAlbumHelpListed=Décoché : l'album devient « non répertorié » — il n'apparaît pas sur la page Galerie mais reste accessible par son lien direct (bouton « Voir la galerie → » de l'actualité liée). Attention : ce n'est pas un contenu privé.
+SiteAlbumHelpPosition=Les albums sont triés par ordre croissant (0 en premier).
+SiteAlbumFieldPublishedLabel=Publier sur le site (décoché = brouillon invisible)
+SiteAlbumErrTitleRequired=Le titre français est obligatoire.
+SiteAlbumMediaAfterCreate=Enregistrez d'abord l'album : vous pourrez ensuite y ajouter photos et vidéos.
+
+SiteAlbumMediaTitle=Photos et vidéos
+SiteAlbumMediaEmpty=Aucun média pour le moment. Ajoutez des photos ou une vidéo ci-dessous.
+SiteAlbumMediaColPreview=Aperçu
+SiteAlbumMediaColType=Type
+SiteAlbumMediaColCaption=Légende (facultative)
+SiteAlbumMediaCaptionPlaceholder=ex : Atelier avec les scolaires
+SiteAlbumMediaImage=Photo
+SiteAlbumMediaVideo=Vidéo
+SiteAlbumMediaSave=Enregistrer légendes et ordre
+SiteAlbumMediaSaveHelp=Met à jour toutes les légendes et positions du tableau, puis republie le site.
+SiteAlbumMediaDeleted=Média supprimé (site mis à jour)
+SiteAlbumMediaConfirmDelete=Supprimer ce média de l'album ?
+SiteAlbumImagesAdded=%s photo(s) ajoutée(s)
+SiteAlbumAddImages=Ajouter des photos
+SiteAlbumAddImagesHelp=Vous pouvez sélectionner plusieurs fichiers à la fois (JPG, PNG, WebP — max 12 Mo chacun). Chaque photo est redimensionnée et compressée automatiquement.
+SiteAlbumAddVideo=Ajouter une vidéo
+SiteAlbumAddVideoHelp=Collez l'adresse d'une vidéo YouTube ou Vimeo : elle sera lue directement dans la galerie du site. Les fichiers vidéo ne sont pas hébergés sur le serveur.
+
+SiteNewsConfSiteRoot=Racine du site web sur le serveur
+SiteNewsConfSiteRootHelp=Laissez vide pour la valeur automatique (répertoire parent de Dolibarr — correct sur OVH où Dolibarr est dans /www/admin).
+SiteNewsConfJsonPath=Chemin du fichier JSON (relatif à la racine du site)
+SiteNewsConfImgDir=Répertoire des images (relatif à la racine du site)
+SiteNewsConfImgMaxWidth=Largeur maximale des images publiées
+SiteNewsConfImgQuality=Qualité JPEG

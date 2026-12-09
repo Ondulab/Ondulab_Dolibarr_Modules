@@ -1,0 +1,130 @@
+/* OCR AI Invoice - Styles */
+
+/* Zone d'upload */
+.ocrainvoice-upload-zone {
+    border: 3px dashed #adb5bd;
+    border-radius: 12px;
+    padding: 60px 40px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: #fafbfc;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.ocrainvoice-upload-zone:hover,
+.ocrainvoice-upload-zone.dragover {
+    border-color: #0d6efd;
+    background: #e7f1ff;
+    transform: scale(1.01);
+}
+
+.ocrainvoice-upload-zone .upload-icon {
+    font-size: 4em;
+    margin-bottom: 10px;
+}
+
+.ocrainvoice-upload-zone .upload-text {
+    font-size: 1.2em;
+    color: #333;
+}
+
+.ocrainvoice-upload-zone .upload-subtext {
+    color: #6c757d;
+    margin-top: 5px;
+}
+
+.ocrainvoice-upload-zone .upload-formats {
+    color: #adb5bd;
+    font-size: 0.85em;
+    margin-top: 10px;
+}
+
+.ocrainvoice-upload-zone input[type="file"] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+#file-info {
+    margin-top: 15px;
+    padding: 10px;
+    background: #d4edda;
+    border-radius: 6px;
+}
+
+#file-info p {
+    margin: 3px 0;
+    color: #155724;
+}
+
+/* Résultat */
+.ocrainvoice-result {
+    padding: 25px;
+    border-radius: 10px;
+    margin: 20px auto;
+    max-width: 600px;
+    text-align: center;
+}
+
+.ocrainvoice-result.success {
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+}
+
+.ocrainvoice-result.warning {
+    background: #fff3cd;
+    border: 1px solid #ffeaa7;
+    color: #856404;
+}
+
+.ocrainvoice-result.error {
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+}
+
+.ocrainvoice-result h3 {
+    margin-top: 0;
+}
+
+/* Confiance */
+.ocrainvoice-confidence {
+    border-radius: 6px;
+}
+
+/* Boutons */
+#analyze-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Table améliorations */
+.ocrainvoice-import td input[type="text"],
+.ocrainvoice-import td input[type="date"] {
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    padding: 4px 8px;
+}
+
+.ocrainvoice-import td input:focus {
+    border-color: #0d6efd;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.15);
+}
+
+/* Badge */
+.badge {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    font-weight: bold;
+}

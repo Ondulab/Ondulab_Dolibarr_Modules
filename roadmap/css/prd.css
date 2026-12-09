@@ -1,0 +1,429 @@
+/* ═══════════════════════════════════════════════════════════
+   PRD — Style Jira Dark Theme
+   Sp3ctra Module Roadmap pour Dolibarr
+   (Préfixe .prd-app pour ne pas polluer le reste de Dolibarr)
+═══════════════════════════════════════════════════════════ */
+
+#prd-app {
+    --bg:           #161A1D;
+    --bg-nav:       #1D2125;
+    --bg-card:      #22272B;
+    --bg-card2:     #282E33;
+    --bg-hover:     #2C333A;
+    --bg-input:     #1D2125;
+    --border:       #2C333A;
+    --border2:      #3B4756;
+    --border-focus: #579DFF;
+    --text:         #B6C2CF;
+    --text-hi:      #DEE4EA;
+    --text-dim:     #8C9BAB;
+    --text-muted:   #4A5568;
+    --text-white:   #FFFFFF;
+    --blue:         #579DFF;
+    --blue-subtle:  #1C2B41;
+    --purple:       #9F8FEF;
+    --purple-subtle:#2E2157;
+    --amber:        #F5A623;
+    --amber-subtle: #342700;
+    --green:        #4BCE97;
+    --green-subtle: #164B35;
+    --red:          #F87168;
+    --red-subtle:   #42221F;
+    --teal:         #60C6D2;
+    --teal-subtle:  #1A3A3F;
+    --r:            6px;
+    --r-sm:         4px;
+    --r-pill:       100px;
+    --shadow-sm:    0 1px 2px rgba(0,0,0,.4);
+    --shadow-md:    0 4px 16px rgba(0,0,0,.5);
+    --shadow-lg:    0 8px 32px rgba(0,0,0,.6);
+    --font:         'Inter', system-ui, sans-serif;
+    --mono:         'JetBrains Mono', monospace;
+    --transition:   .14s cubic-bezier(.2,0,.38,.9);
+
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font);
+    line-height: 1.5;
+    padding: 16px;
+    border-radius: var(--r);
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+#prd-app *, #prd-app *::before, #prd-app *::after { box-sizing: border-box; }
+
+/* ═══════════════════════════════════════════════ TOAST ══ */
+#prd-app .toast {
+    position: fixed; bottom: 24px; right: 24px; z-index: 9999;
+    background: var(--bg-card2); border: 1px solid var(--border2);
+    border-radius: var(--r); padding: 10px 16px;
+    font-size: 12px; font-weight: 500; color: var(--text);
+    box-shadow: var(--shadow-lg); opacity: 0; transform: translateY(6px);
+    transition: all .22s; pointer-events: none;
+}
+#prd-app .toast.show { opacity: 1; transform: translateY(0); }
+#prd-app .toast.ok   { border-color: #216E4E; color: var(--green); }
+#prd-app .toast.err  { border-color: #AE2A19; color: var(--red); }
+
+/* ═══════════════════════════════════════════════ TOOLBAR ══ */
+#prd-app .prd-toolbar {
+    display: flex; gap: 6px; align-items: center;
+    padding: 8px 12px; margin-bottom: 12px;
+    background: var(--bg-nav); border: 1px solid var(--border);
+    border-radius: var(--r); flex-wrap: wrap;
+}
+#prd-app .prd-toolbar .header-spacer { flex: 1; }
+#prd-app .prd-toolbar .header-date { font-size: 11px; color: var(--text-muted); }
+#prd-app .btn {
+    display: inline-flex; align-items: center; gap: 5px;
+    padding: 0 12px; height: 30px; border-radius: var(--r-sm);
+    font-family: var(--font); font-size: 12px; font-weight: 500;
+    cursor: pointer; border: 1px solid transparent;
+    transition: background var(--transition), border-color var(--transition), color var(--transition);
+    white-space: nowrap; text-decoration: none; line-height: 1;
+}
+#prd-app .btn-ghost { background: transparent; border-color: var(--border2); color: var(--text-dim); }
+#prd-app .btn-ghost:hover { background: var(--bg-hover); color: var(--text-hi); }
+#prd-app .btn-subtle { background: var(--bg-card2); border-color: transparent; color: var(--text-dim); }
+#prd-app .btn-subtle:hover { background: var(--bg-hover); color: var(--text-hi); }
+#prd-app .btn-primary { background: #1868DB; border-color: transparent; color: #fff; }
+#prd-app .btn-primary:hover { background: #1F7FEB; }
+#prd-app .btn-label { cursor: pointer; }
+
+/* ═══════════════════════════════════════════════ LAYOUT ══ */
+#prd-app .main {
+    max-width: 1100px; margin: 0 auto;
+    display: flex; flex-direction: column; gap: 20px;
+}
+#prd-app .page-title-bar {
+    display: flex; align-items: baseline; gap: 10px;
+    padding: 4px 0 12px; border-bottom: 1px solid var(--border);
+}
+#prd-app .page-title { font-size: 18px; font-weight: 700; color: var(--text-white); letter-spacing: -.4px; }
+#prd-app .page-subtitle { font-size: 12px; color: var(--text-muted); }
+
+/* ═══════════════════════════════════════════════ TOC ══ */
+#prd-app .toc-bar {
+    background: var(--bg-card); border: 1px solid var(--border);
+    border-radius: var(--r); padding: 12px 18px;
+    display: flex; gap: 6px; flex-wrap: wrap; align-items: center;
+}
+#prd-app .toc-label { font-size: 10px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: .6px; margin-right: 4px; }
+#prd-app .toc-link {
+    font-size: 11px; color: var(--text-dim); text-decoration: none;
+    padding: 3px 9px; border-radius: var(--r-pill);
+    border: 1px solid var(--border); background: var(--bg-card2);
+    transition: all var(--transition);
+}
+#prd-app .toc-link:hover { color: var(--blue); border-color: var(--blue); background: var(--blue-subtle); }
+
+/* ═══════════════════════════════════════════════ SECTION ══ */
+#prd-app .prd-section {
+    background: var(--bg-card); border: 1px solid var(--border);
+    border-radius: var(--r); overflow: hidden;
+}
+#prd-app .section-head {
+    display: flex; align-items: center; gap: 12px;
+    padding: 14px 18px; cursor: pointer; user-select: none;
+    transition: background var(--transition);
+    border-bottom: 1px solid transparent;
+}
+#prd-app .section-head:hover { background: var(--bg-card2); }
+#prd-app .prd-section:not(.collapsed) .section-head { border-bottom-color: var(--border); }
+#prd-app .section-icon {
+    font-size: 16px; flex-shrink: 0; min-width: 22px; text-align: center;
+    border-radius: var(--r-sm); padding: 1px 2px; cursor: text;
+    transition: background var(--transition), box-shadow var(--transition);
+}
+#prd-app .section-icon:focus { background: var(--bg-input); box-shadow: 0 0 0 2px var(--border-focus); outline: none; user-select: all; }
+#prd-app .section-num {
+    font-family: var(--mono); font-size: 10px; font-weight: 600;
+    color: var(--text-muted); background: var(--bg-card2);
+    border: 1px solid var(--border); border-radius: var(--r-sm);
+    padding: 2px 7px; flex-shrink: 0;
+}
+#prd-app .section-title {
+    font-size: 14px; font-weight: 600; color: var(--text-hi);
+    flex: 1; letter-spacing: -.2px; border-radius: var(--r-sm);
+    padding: 2px 6px; margin: -2px -6px;
+    transition: background var(--transition), box-shadow var(--transition);
+}
+#prd-app .section-title:focus { background: var(--bg-input); box-shadow: 0 0 0 2px var(--border-focus); outline: none; cursor: text; }
+#prd-app .section-chevron { font-size: 9px; color: var(--text-muted); transition: transform .2s; flex-shrink: 0; }
+#prd-app .prd-section.collapsed .section-chevron { transform: rotate(-90deg); }
+#prd-app .section-body { padding: 20px 22px; display: flex; flex-direction: column; gap: 16px; }
+#prd-app .prd-section.collapsed .section-body { display: none; }
+#prd-app .section-actions { display: flex; gap: 2px; opacity: 0; transition: opacity var(--transition); flex-shrink: 0; }
+#prd-app .section-head:hover .section-actions { opacity: 1; }
+#prd-app .sa-btn {
+    width: 24px; height: 24px; border-radius: var(--r-sm);
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer; color: var(--text-muted); font-size: 11px;
+    background: transparent; border: none; font-family: var(--font);
+    transition: all var(--transition);
+}
+#prd-app .sa-btn:hover { background: var(--bg-hover); color: var(--text-hi); }
+#prd-app .sa-del:hover { background: var(--red-subtle); color: var(--red); }
+
+/* ═══════════════════════════════════════════════ STATUS TAG ══ */
+#prd-app .status-tag {
+    display: inline-flex; align-items: center; gap: 5px;
+    padding: 3px 9px; border-radius: var(--r-sm);
+    font-size: 10.5px; font-weight: 600; cursor: pointer;
+    user-select: none; transition: filter var(--transition);
+    white-space: nowrap; flex-shrink: 0;
+}
+#prd-app .status-tag:hover { filter: brightness(1.15); }
+#prd-app .status-tag-dot { width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
+#prd-app .st-defined   { background: var(--green-subtle);  color: var(--green);  }
+#prd-app .st-todo      { background: var(--red-subtle);    color: var(--red);    }
+#prd-app .st-discuss   { background: var(--amber-subtle);  color: var(--amber);  }
+#prd-app .st-partial   { background: var(--teal-subtle);   color: var(--teal);   }
+
+/* ═══════════════════════════════════════════════ FIELD ══ */
+#prd-app .field-group { display: flex; flex-direction: column; gap: 6px; }
+#prd-app .field-header { display: flex; align-items: center; gap: 8px; }
+#prd-app .field-label {
+    font-size: 10px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: .7px; flex: 1;
+    border-radius: var(--r-sm); padding: 2px 4px; margin: -2px -4px;
+    transition: background var(--transition), box-shadow var(--transition);
+    outline: none;
+}
+#prd-app .field-label:focus { background: var(--bg-input); box-shadow: 0 0 0 2px var(--border-focus); color: var(--text-hi); }
+#prd-app .field-body {
+    background: var(--bg-card2); border: 1px solid var(--border);
+    border-radius: var(--r); padding: 11px 14px;
+    font-size: 13px; color: var(--text); line-height: 1.65;
+    outline: none; min-height: 42px;
+    transition: border-color var(--transition), background var(--transition);
+}
+#prd-app .field-body:focus { border-color: var(--border-focus); background: var(--bg-input); color: var(--text-hi); }
+#prd-app .field-body:empty:before { content: attr(data-placeholder); color: var(--text-muted); font-style: italic; pointer-events: none; }
+#prd-app .field-body[data-status="todo"]    { border-left: 3px solid var(--red); }
+#prd-app .field-body[data-status="discuss"] { border-left: 3px solid var(--amber); }
+#prd-app .field-body[data-status="partial"] { border-left: 3px solid var(--teal); }
+#prd-app .item-del {
+    width: 22px; height: 22px; border-radius: var(--r-sm); flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer; color: var(--text-muted); font-size: 11px;
+    opacity: 0; transition: all var(--transition);
+    background: transparent; border: none;
+}
+#prd-app .field-group:hover > .field-header > .item-del,
+#prd-app .divider-wrap:hover > .item-del { opacity: 1; }
+#prd-app .item-del:hover { background: var(--red-subtle); color: var(--red); }
+
+/* ═══════════════════════════════════════════════ SPEC GRID ══ */
+#prd-app .spec-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
+#prd-app .spec-card {
+    background: var(--bg-card2); border: 1px solid var(--border);
+    border-radius: var(--r); padding: 12px 14px; position: relative;
+}
+#prd-app .spec-card-key {
+    font-size: 10px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: .6px; margin-bottom: 6px;
+    outline: none; border-radius: var(--r-sm); padding: 1px 3px; margin-left: -3px;
+    transition: background var(--transition), box-shadow var(--transition);
+}
+#prd-app .spec-card-key:focus { background: var(--bg-input); box-shadow: 0 0 0 2px var(--border-focus); color: var(--text-hi); }
+#prd-app .spec-card-val {
+    font-size: 13px; color: var(--text-hi); font-weight: 500;
+    outline: none; display: block;
+    border-radius: var(--r-sm); padding: 1px 3px; margin: -1px -3px;
+}
+#prd-app .spec-card-val:focus { background: var(--bg-input); box-shadow: 0 0 0 2px var(--border-focus); }
+#prd-app .spec-del {
+    position: absolute; top: 6px; right: 6px;
+    width: 20px; height: 20px; border-radius: var(--r-sm);
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer; color: var(--text-muted); font-size: 10px;
+    opacity: 0; transition: all var(--transition);
+    background: transparent; border: none;
+}
+#prd-app .spec-card:hover .spec-del { opacity: 1; }
+#prd-app .spec-del:hover { background: var(--red-subtle); color: var(--red); }
+
+/* ═══════════════════════════════════════════════ PERSONA CARDS ══ */
+#prd-app .persona-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+#prd-app .persona-card {
+    background: var(--bg-card2); border: 1px solid var(--border);
+    border-radius: var(--r); padding: 16px; position: relative;
+}
+#prd-app .persona-card-header { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+#prd-app .persona-avatar {
+    width: 36px; height: 36px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px; flex-shrink: 0; outline: none; cursor: text;
+    transition: box-shadow var(--transition);
+}
+#prd-app .persona-avatar:focus { box-shadow: 0 0 0 2px var(--border-focus); }
+#prd-app .persona-name {
+    font-size: 13px; font-weight: 700; color: var(--text-hi);
+    outline: none; border-radius: var(--r-sm); padding: 1px 3px;
+}
+#prd-app .persona-name:focus { background: var(--bg-input); box-shadow: 0 0 0 2px var(--border-focus); }
+#prd-app .persona-role { font-size: 11px; color: var(--text-muted); margin-top: 1px; outline: none; border-radius: var(--r-sm); padding: 1px 3px; }
+#prd-app .persona-role:focus { background: var(--bg-input); box-shadow: 0 0 0 2px var(--border-focus); }
+#prd-app .persona-needs {
+    font-size: 12px; color: var(--text-dim); line-height: 1.6;
+    outline: none; border-radius: var(--r-sm); padding: 2px 3px;
+}
+#prd-app .persona-needs:focus { background: rgba(255,255,255,.025); box-shadow: 0 0 0 2px var(--border-focus); }
+#prd-app .persona-del {
+    position: absolute; top: 8px; right: 8px;
+    width: 22px; height: 22px; border-radius: var(--r-sm);
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer; color: var(--text-muted); font-size: 11px;
+    opacity: 0; transition: all var(--transition);
+    background: transparent; border: none;
+}
+#prd-app .persona-card:hover .persona-del { opacity: 1; }
+#prd-app .persona-del:hover { background: var(--red-subtle); color: var(--red); }
+
+/* ═══════════════════════════════════════════════ USER STORIES ══ */
+#prd-app .us-table { width: 100%; border-collapse: collapse; }
+#prd-app .us-table th {
+    padding: 7px 12px; text-align: left;
+    font-size: 10px; font-weight: 600; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: .6px;
+    border-bottom: 1px solid var(--border); background: var(--bg-nav);
+}
+#prd-app .us-table td {
+    padding: 9px 12px; font-size: 12px; color: var(--text);
+    border-bottom: 1px solid var(--border); vertical-align: top;
+}
+#prd-app .us-table tr:last-child td { border-bottom: none; }
+#prd-app .us-table tr:hover td { background: rgba(255,255,255,.018); }
+#prd-app .us-table tr:hover .us-del { opacity: 1; }
+#prd-app .us-table td:focus { outline: none; background: var(--bg-input); box-shadow: inset 0 0 0 2px var(--border-focus); border-radius: var(--r-sm); color: var(--text-hi); }
+#prd-app .us-del {
+    width: 22px; height: 22px; border-radius: var(--r-sm); flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer; color: var(--text-muted); font-size: 12px;
+    opacity: 0; transition: all var(--transition);
+    background: transparent; border: none;
+}
+#prd-app .us-del:hover { background: var(--red-subtle); color: var(--red); }
+#prd-app .add-row {
+    display: flex; align-items: center; gap: 8px;
+    padding: 8px 12px; color: var(--text-muted);
+    font-size: 12px; font-weight: 500; cursor: pointer;
+    transition: color var(--transition), background var(--transition);
+    border-top: 1px solid var(--border);
+}
+#prd-app .add-row::before { content: '+'; font-size: 15px; color: inherit; }
+#prd-app .add-row:hover { color: var(--blue); background: rgba(87,157,255,.05); }
+
+/* ═══════════════════════════════════════════════ CHECKLIST ══ */
+#prd-app .checklist { display: flex; flex-direction: column; gap: 4px; }
+#prd-app .check-item {
+    display: flex; align-items: flex-start; gap: 10px;
+    padding: 8px 10px; border-radius: var(--r);
+    background: var(--bg-card2); border: 1px solid var(--border);
+    transition: background var(--transition);
+}
+#prd-app .check-item:hover { background: var(--bg-hover); }
+#prd-app .check-item:hover .check-del { opacity: 1; }
+#prd-app .check-cb {
+    width: 16px; height: 16px; flex-shrink: 0; margin-top: 1px;
+    cursor: pointer; accent-color: var(--green); border-radius: 3px;
+}
+#prd-app .check-text {
+    flex: 1; font-size: 12.5px; color: var(--text);
+    outline: none; border-radius: var(--r-sm); padding: 0 2px; line-height: 1.5;
+}
+#prd-app .check-text:focus { background: rgba(255,255,255,.04); box-shadow: 0 0 0 2px var(--border-focus); }
+#prd-app .check-item.checked .check-text { text-decoration: line-through; color: var(--text-muted); }
+#prd-app .check-del {
+    width: 20px; height: 20px; flex-shrink: 0;
+    border-radius: var(--r-sm); display: flex; align-items: center; justify-content: center;
+    cursor: pointer; color: var(--text-muted); font-size: 11px;
+    opacity: 0; transition: all var(--transition);
+    background: transparent; border: none;
+}
+#prd-app .check-del:hover { background: var(--red-subtle); color: var(--red); }
+#prd-app .add-check {
+    display: flex; align-items: center; gap: 8px;
+    padding: 6px 10px; color: var(--text-muted); font-size: 12px;
+    font-weight: 500; cursor: pointer;
+    transition: color var(--transition), background var(--transition);
+    border-radius: var(--r);
+}
+#prd-app .add-check::before { content: '+'; font-size: 14px; color: inherit; }
+#prd-app .add-check:hover { color: var(--blue); background: rgba(87,157,255,.05); }
+
+/* ═══════════════════════════════════════════════ OUT-OF-SCOPE ══ */
+#prd-app .oos-list { display: flex; flex-direction: column; gap: 4px; }
+#prd-app .oos-item {
+    display: flex; align-items: center; gap: 10px;
+    padding: 8px 12px; border-radius: var(--r);
+    background: var(--red-subtle); border: 1px solid rgba(248,113,104,.2);
+    font-size: 12.5px; color: var(--text-dim);
+}
+#prd-app .oos-item:hover .oos-del { opacity: 1; }
+#prd-app .oos-icon { font-size: 12px; color: var(--red); flex-shrink: 0; }
+#prd-app .oos-text { flex: 1; outline: none; border-radius: var(--r-sm); padding: 0 2px; }
+#prd-app .oos-text:focus { background: rgba(255,255,255,.04); box-shadow: 0 0 0 2px var(--border-focus); }
+#prd-app .oos-del {
+    width: 20px; height: 20px; border-radius: var(--r-sm);
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer; color: var(--text-muted); font-size: 11px;
+    opacity: 0; transition: all var(--transition);
+    background: transparent; border: none;
+}
+#prd-app .oos-del:hover { background: rgba(248,113,104,.2); color: var(--red); }
+#prd-app .add-oos {
+    display: flex; align-items: center; gap: 8px;
+    padding: 6px 10px; color: var(--text-muted); font-size: 12px;
+    font-weight: 500; cursor: pointer;
+    transition: color var(--transition), background var(--transition);
+    border-radius: var(--r);
+}
+#prd-app .add-oos::before { content: '+'; font-size: 14px; color: inherit; }
+#prd-app .add-oos:hover { color: var(--red); background: rgba(248,113,104,.06); }
+
+/* ═══════════════════════════════════════════════ DIVIDER ══ */
+#prd-app .sub-divider {
+    font-size: 10px; font-weight: 700; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: .8px;
+    border-bottom: 1px solid var(--border); padding-bottom: 6px; margin-top: 4px;
+    flex: 1; outline: none; border-radius: var(--r-sm);
+    transition: background var(--transition), box-shadow var(--transition);
+}
+#prd-app .sub-divider:focus { background: var(--bg-input); box-shadow: 0 0 0 2px var(--border-focus); color: var(--text-hi); padding: 2px 6px; margin-top: 2px; }
+#prd-app .divider-wrap { display: flex; align-items: flex-end; gap: 4px; }
+
+/* ═══════════════════════════════════════════════ ADD-ITEM BAR ══ */
+#prd-app .add-item-bar {
+    display: flex; gap: 6px; flex-wrap: wrap;
+    padding: 10px 0 0; margin-top: 8px;
+    border-top: 1px dashed var(--border);
+}
+#prd-app .add-item-btn {
+    font-size: 11px; color: var(--text-muted);
+    padding: 4px 10px; border-radius: var(--r-pill);
+    border: 1px dashed var(--border); cursor: pointer;
+    transition: all var(--transition); background: transparent;
+    font-family: var(--font); font-weight: 500;
+}
+#prd-app .add-item-btn:hover { color: var(--blue); border-color: var(--blue); background: var(--blue-subtle); }
+
+/* ═══════════════════════════════════════════════ ADD-SECTION ══ */
+#prd-app .add-section {
+    display: flex; align-items: center; justify-content: center;
+    gap: 8px; padding: 14px;
+    color: var(--text-muted); font-size: 13px; font-weight: 500;
+    cursor: pointer; border: 2px dashed var(--border);
+    border-radius: var(--r);
+    transition: all var(--transition);
+}
+#prd-app .add-section:hover { color: var(--blue); border-color: var(--blue); background: var(--blue-subtle); }
+
+/* ═══════════════════════════════════════════════ RESPONSIVE ══ */
+@media (max-width: 640px) {
+    #prd-app { padding: 10px; }
+    #prd-app .spec-grid { grid-template-columns: 1fr 1fr; }
+    #prd-app .persona-grid { grid-template-columns: 1fr; }
+}

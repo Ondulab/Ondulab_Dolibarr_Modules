@@ -1,0 +1,8 @@
+/* PayPal Sync - Custom styles */
+
+/* Amount styling */
+.paypalsync-credit { color: #10b981; font-weight: bold; }
+.paypalsync-debit { color: #ef4444; font-weight: bold; }
+
+/* Transaction ID monospace */
+.paypalsync-txid { font-family: monospace; font-size: 0.9em; }

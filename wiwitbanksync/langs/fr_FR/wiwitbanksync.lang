@@ -1,0 +1,404 @@
+# WiwitBankSync - Fichier de langue français
+
+# Module
+ModuleWiwitBankSyncName = WiwitBankSync
+ModuleWiwitBankSyncDesc = Synchronisation bancaire Enable Banking (DSP2) et lettrage automatique
+WiwitBankSyncDescription = Importe les opérations de vos comptes via Enable Banking (DSP2) et les lettre avec vos factures, commandes et paiements. Version modifiée pour Ondulab (voir doc/CORRECTIFS_LOCAUX.md).
+
+# Menu
+WiwitBankSync = Synchro bancaire
+WiwitBankSyncArea = Synchro bancaire
+Dashboard = Tableau de bord
+Configuration = Configuration
+PontoSync = Synchro bancaire
+TransactionsToReconcile = Transactions à lettrer
+
+# Setup
+WiwitBankSyncSetup = Configuration WiwitBankSync
+Settings = Paramètres
+About = À propos
+BackToModuleList = Retour à la liste des modules
+
+# Configuration
+
+# Connection
+TestConnection = Tester la connexion
+ConnectionStatus = État de la connexion
+ConnectionSuccessful = Connexion réussie
+ConnectionFailed = Échec de la connexion
+CredentialsConfigured = Identifiants configurés
+CurrentMode = Mode actuel
+TokenStatus = État du token
+Token = Token
+Valid = Valide
+Expired = Expiré ou manquant
+NoToken = Pas de token
+ExpiresAt = Expire le
+Configured = Configuré
+NotConfigured = Non configuré
+
+# Dashboard
+PontoNotConfigured = Enable Banking n'est pas configuré.
+GoToSetup = Aller à la configuration
+QuickActions = Actions rapides
+ViewAccounts = Voir les comptes
+LinkedAccounts = Comptes bancaires liés
+NoAccountsLinked = Aucun compte bancaire lié. Connectez la banque depuis l'onglet Enable Banking de la configuration.
+ErrorLoadingAccounts = Erreur lors du chargement des comptes
+
+# Accounts
+PontoAccounts = Comptes synchronisés
+AccountName = Nom du compte
+IBAN = IBAN
+Balance = Solde
+Currency = Devise
+DolibarrAccount = Compte Dolibarr
+DolibarrAccountsNotLinked = Comptes Dolibarr non liés
+AllAccountsLinked = Tous les comptes bancaires sont déjà liés
+LinkToPonto = Lier à la banque
+NoPontoAccountsAvailable = Aucun compte autorisé. Connectez la banque depuis l'onglet Enable Banking de la configuration.
+ErrorLoadingPontoAccounts = Erreur lors du chargement des comptes
+
+# Bank Account Tab
+PontoAccountID = Identifiant du compte
+Linked = Lié
+NotLinked = Non lié
+LastSync = Dernière synchronisation
+Never = Jamais
+SyncNow = Synchroniser maintenant
+Unlink = Délier
+LinkPontoAccount = Lier un compte autorisé
+LinkAccount = Lier le compte
+IBANMatch = IBAN correspondant
+PontoAccountLinked = Compte lié avec succès
+PontoAccountUnlinked = Compte délié
+NoPontoAccountLinked = Aucun compte autorisé lié à ce compte bancaire
+SyncPonto = Synchroniser la banque
+
+# Sync
+SyncCompleted = Synchronisation terminée: %s transactions importées, %s lettrées automatiquement
+SyncAllAccounts = Synchroniser tous les comptes
+SyncAllCompleted = Synchronisation terminée: %s comptes synchronisés, %s transactions importées, %s lettrées automatiquement
+FetchAllTransactions = Vérifier transactions
+FetchAllCompleted = Vérification terminée: %s comptes vérifiés, %s transactions importées, %s lettrées automatiquement
+
+# Transactions
+RecentTransactions = Transactions récentes
+NoUnreconciledTransactions = Aucune transaction non lettrée
+NoTransactionsToReconcile = Aucune transaction à lettrer
+ViewAllTransactions = Voir toutes les transactions
+TransactionInfo = Informations de la transaction
+PontoTransactionID = Identifiant de l'opération
+CustomerPayment = Paiement client (Entrant)
+SupplierPayment = Paiement fournisseur (Sortant)
+CustomerInvoice = Facture client
+SupplierInvoice = Facture fournisseur
+Type = Type
+
+# Reconciliation
+Reconcile = Lettrer
+ManualReconciliation = Lettrage manuel
+MatchingInvoices = Factures correspondantes (même montant)
+SearchInvoice = Rechercher une facture
+NoInvoiceFound = Aucune facture correspondante trouvée
+EnterSearchCriteria = Entrez une référence ou un nom de tiers pour rechercher
+ReconciliationDone = Lettrage effectué avec succès
+IgnoreTransaction = Ignorer cette transaction
+CreateVariousPayment = Paiement divers (OD)
+TransactionIgnored = Transaction marquée comme ignorée
+TransactionsIgnored = %s transactions marquées comme ignorées
+ConfirmIgnore = Êtes-vous sûr de vouloir ignorer cette transaction ?
+Ignore = Ignorer
+
+# Status
+Pending = En attente
+Auto = Lettrage auto
+Manual = Lettrage manuel
+Ignored = Ignoré
+Status = Statut
+
+# About page
+ModuleName = Nom du module
+Version = Version
+Author = Auteur
+Description = Description
+Features = Fonctionnalités
+FeatureConnect = Lecture des comptes via Enable Banking (DSP2, consentement de 180 jours)
+FeatureAccounts = Voir tous vos comptes bancaires liés
+FeatureTransactions = Import des opérations, lettrage automatique et délettrage
+
+# Errors
+ErrorFieldRequired = Le champ '%s' est requis
+Error = Erreur
+TransactionNotFound = Transaction non trouvée
+TransactionAlreadyProcessed = Cette transaction a déjà été traitée
+
+# Common
+Yes = Oui
+No = Non
+Save = Enregistrer
+Back = Retour
+Search = Rechercher
+All = Tous
+Date = Date
+Label = Libellé
+Amount = Montant
+Reference = Référence
+ThirdParty = Tiers
+Ref = Référence
+AmountTTC = Montant TTC
+Remain = Restant dû
+Action = Action
+Actions = Actions
+SupplierRef = Référence fournisseur
+BankAccount = Compte bancaire
+Counterpart = Contrepartie
+RemittanceInfo = Communication
+AccountingCode = Code comptable
+IgnoreSelected = Ignorer la sélection
+Processed = Traité
+Reconciled = Lettré
+Create = Créer
+NoAccountingCodeFound = Aucun compte comptable trouvé. Veuillez configurer votre plan comptable.
+Selected = Sélection
+ReconcileSelected = Lettrer la sélection
+NoInvoiceSelected = Aucune facture sélectionnée
+Invoices = factures
+AddToSelection = Ajouter à la sélection
+DeleteAll = Tout supprimer
+Total = Total
+
+# Suggestions
+SuggestedMatch = Correspondance suggérée
+AcceptSuggestion = Accepter
+MatchByOGM = Communication structurée (OGM)
+MatchByIBANAmount = IBAN + Montant exact
+MatchByAmount = Montant exact
+NoSuggestion = Aucune suggestion
+SuggestionAccepted = Suggestion acceptée et lettrage effectué
+
+# Reconciliation Types
+ReconciliationTypes = Types de lettrage activés
+AutoReconciliationTypes = Lettrage automatique par type de document
+AutoReconciliationTypesHelp = <b>ON</b> = Lettrage automatique si correspondance unique trouvée<br><b>OFF</b> = Mode semi-auto (suggestion stockée, vous validez manuellement)
+IncomingPayments = Paiements entrants
+OutgoingPayments = Paiements sortants
+Special = Spécial
+Credit = Crédit
+Debit = Débit
+ModuleDisabled = Module %s désactivé
+Disabled = Désactivé
+
+# Customer documents
+CustomerInvoices = Factures clients
+ReconcileCustomerInvoicesDesc = Lettrage auto avec les factures clients impayées
+Orders = Commandes
+ReconcileOrdersDesc = Lettrage auto avec les commandes (crée facture + paiement)
+Proposals = Propositions commerciales
+ReconcileProposalsDesc = Lettrage auto avec les devis signés (crée commande + facture + paiement)
+
+# Supplier documents
+SupplierInvoices = Factures fournisseurs
+ReconcileSupplierInvoicesDesc = Lettrage auto avec les factures fournisseurs impayées
+
+# Fiscal documents (manual suggestions only - no auto-reconcile)
+Salaries = Salaires
+ReconcileSalariesDesc = Suggestions manuelles avec les salaires impayés
+VATPayments = Paiements TVA
+ReconcileVATDesc = Suggestions manuelles avec les déclarations TVA impayées
+SocialContributions = Charges sociales
+ReconcileSocialContribDesc = Suggestions manuelles avec les charges sociales impayées
+FiscalSuggestionsOnly = Ces documents sont affichés en suggestions manuelles uniquement (pas de lettrage automatique)
+
+# Internal transfers
+InternalTransfer = Virement interne
+InternalTransfers = Virements internes
+ManualInternalTransfer = Virement interne manuel
+ManualInternalTransferDesc = Sélectionnez le compte bancaire de destination/origine pour créer un virement interne
+ReconcileInternalTransfersDesc = Détection et liaison auto des virements entre comptes
+
+# Matching documents
+MatchingDocuments = Documents correspondants
+FiscalObligations = Obligations fiscales
+CreatesInvoiceAndPayment = Crée facture + paiement
+CreatesOrderInvoicePayment = Crée commande + facture + paiement
+
+# Invoice reference matching
+StructuredReference = Communication structurée
+InvoiceReference = Référence facture
+IBANAndAmount = IBAN + Montant
+AmountMatch = Correspondance montant
+
+# Matching methods configuration
+MatchingMethods = Méthodes de correspondance
+MatchingMethodsHelp = <b>ON</b> = Lettrage automatique quand cette méthode trouve une correspondance<br><b>OFF</b> = Suggestion uniquement (validation manuelle requise)
+MatchMethodOGM = Communication de paiement
+MatchMethodOGMDescFull = Clients: OGM belge (+++xxx/xxxx/xxxxx+++)<br>Fournisseurs: communication demandée (extrafield wiwit_structured_ref)
+MatchMethodOGMDescSupplierOnly = Fournisseurs: communication demandée par le fournisseur (extrafield wiwit_structured_ref)<br><em>Clients: Activez "Communication structurée" dans Configuration > Factures</em>
+MatchMethodReference = Référence facture dans libellé
+MatchMethodReferenceDesc = Recherche du numéro de facture (ref ou ref_supplier) dans le libellé
+MatchMethodIBANAmount = IBAN + Montant exact
+MatchMethodIBANAmountDesc = Correspondance par IBAN du tiers + montant exact de la facture impayée
+Reliability = Fiabilité
+
+# Re-detection
+RedetectMatches = Re-détecter les correspondances
+MatchDetectionDone = Détection des correspondances terminée
+
+# Permissions
+PermissionDenied = Permission refusée
+IgnoreTransactionHelp = Cette transaction sera marquée comme ignorée et ne sera plus proposée au lettrage
+ConfirmIgnoreTransaction = Êtes-vous sûr de vouloir ignorer cette transaction ?
+
+AuthMode = Mode d'authentification
+AddBankAccounts = Ajouter des comptes bancaires
+DeletePontoAccount = Retirer le compte
+ConfirmDeletePontoAccount = Retirer ce compte d'Enable Banking ? Le compte Dolibarr sera délié.
+PontoAccountDeleted = Compte retiré
+ErrorDeletingPontoAccount = Erreur lors du retrait du compte
+ReconnectBank = Reconnecter
+PaymentMethodUpdated = Votre moyen de paiement a ete mis a jour avec succes.
+PerfectMatch = Match parfait !
+Excess = Exces
+
+# Matching Tiers (v1.6)
+BankSyncMatching = Matching BankSync
+MatchingCriteria = Critères de rapprochement automatique
+AddMatchCriteria = Ajouter un critère de rapprochement
+MatchTypeIBAN = IBAN
+MatchTypeName = Nom contrepartie
+MatchTypeCreditorId = Identifiant créancier SEPA
+MatchValue = Valeur
+MatchSource = Source
+MatchSourceManual = Manuel
+MatchSourceAuto = Appris automatiquement
+RecentMatchedTransactions = Dernières transactions rapprochées
+NoBankSyncTransactions = Aucune transaction rapprochée trouvée
+NoMatchingCriteria = Aucun critère de rapprochement configuré
+ConfirmDeleteMatch = Êtes-vous sûr de vouloir supprimer ce critère de rapprochement ?
+MatchCriteriaAdded = Critère de rapprochement ajouté
+MatchCriteriaDeleted = Critère de rapprochement supprimé
+MatchCriteriaExists = Ce critère de rapprochement existe déjà
+ThirdPartyBankAccounts = Comptes bancaires
+UnpaidInvoicesOfThirdParty = Factures impayées de %s
+AutoReconcile = Lettrage auto
+AutoReconcileEnabled = Lettrage automatique activé
+AutoReconcileDisabled = Lettrage automatique désactivé
+MatchByReferenceTruncated = Référence fournisseur tronquée par la banque, montant et date confirmés
+MatchByIBANAmount = Tiers reconnu par IBAN, facture impayée du même montant
+MatchByCreditorAmount = Tiers reconnu par identifiant créancier SEPA, facture impayée du même montant
+MatchByNameAmount = Tiers reconnu par son nom dans le libellé, facture impayée du même montant
+ReconciledExistingBankLine = écriture bancaire déjà saisie
+Maintenance = Maintenance
+FetchAllTransactionsDesc = Relit toutes les opérations encore fournies par la banque (89 derniers jours). Les opérations déjà importées sont ignorées.
+MatchByRule = Correspondance par règle
+
+# Unreconcile (Délettrage)
+Unreconcile = Délettrer
+UnreconcileDone = Lettrage annulé avec succès. La transaction est de nouveau en attente.
+UnreconcileFailed = Impossible d'annuler le lettrage de cette transaction.
+UnreconcileHelp = Annule le lettrage : supprime le paiement Dolibarr associé et remet l'opération en « À lettrer ».
+ConfirmUnreconcile = Êtes-vous sûr de vouloir annuler ce lettrage ? Le paiement Dolibarr correspondant sera supprimé et la transaction redeviendra à lettrer.
+ConfirmUnreconcileTransfer = Êtes-vous sûr de vouloir annuler ce virement interne ? Les deux écritures bancaires (source et destination) seront supprimées et les opérations redeviendront à lettrer.
+
+
+# Unignore (restaurer une transaction ignorée)
+Unignore = Restaurer
+UnignoreTransaction = Restaurer la transaction
+UnignoreHelp = Restaure la transaction : la remet en "À lettrer" pour qu'elle puisse de nouveau être traitée.
+ConfirmUnignore = Êtes-vous sûr de vouloir restaurer cette transaction ? Elle sera retirée de la liste des ignorées et redeviendra disponible au lettrage.
+TransactionUnignored = Transaction restaurée et remise à lettrer
+UnignoreFailed = Échec de la restauration de la transaction
+
+# Enable Banking
+EnableBankingAccounts = Comptes Enable Banking
+EnableBankingActiveNotice = Enable Banking est le fournisseur actif. Connexion à la banque et comptes : <a href="%s">onglet Enable Banking</a>. Les réglages de lettrage ci-dessous s'appliquent aux opérations importées.
+EbIntro = Enable Banking lit les opérations directement auprès de la banque (DSP2, mode restreint, gratuit pour vos propres comptes). Elles arrivent dans les « Transactions à lettrer ».
+EbCallbackToDeclare = URL de retour à déclarer dans l'application Enable Banking :
+EbApplication = Fournisseur et application Enable Banking
+EbAppId = Identifiant d'application
+EbAppIdHelp = UUID affiché dans le Control Panel Enable Banking (= nom du fichier .pem)
+EbKeyPath = Fichier de clé privée
+EbKeyPathHelp = Chemin absolu hors du dossier web. La clé n'est jamais stockée en base.
+EbKeyReadable = lisible
+EbKeyMissing = introuvable
+EbInvalidAppId = Identifiant d'application invalide (format UUID attendu)
+EbKeyInWebRoot = La clé privée doit être hors du dossier web de Dolibarr
+EbConsent = Consentement bancaire
+EbBusinessAccounts = Comptes professionnels
+EbPersonalAccounts = Comptes personnels
+EbConnectBank = Connecter / renouveler %s
+EbConnectFailed = Impossible de démarrer la connexion :
+EbBankRefused = La banque a refusé ou annulé la connexion :
+EbStateMismatch = Retour de la banque non reconnu (session expirée ?). Relancez la connexion.
+EbSessionFailed = Création de la session impossible :
+EbAccountsAuthorized = %s compte(s) autorisé(s). Liez-les à vos comptes Dolibarr ci-dessous.
+EbConsentExpired = consentement expiré le %s, reconnectez la banque
+EbConsentExpiresSoon = consentement à renouveler avant le %s (%s j)
+EbConsentUntil = Consentement jusqu'au
+EbNoAccount = Aucun compte autorisé. Lancez la connexion ci-dessus.
+EbResumeFrom = Reprise à partir du
+EbBankHistory = historique banque (89 j)
+EbAccountLinked = Compte lié. La première synchronisation reprend après la dernière date importée par Ponto.
+EbAccountAlreadyLinked = Ce compte Enable Banking est déjà lié à un autre compte Dolibarr
+EbAccountRemoved = Compte retiré d'Enable Banking
+EbConfirmRemove = Retirer ce compte d'Enable Banking ? Il faudra reconnecter la banque pour le synchroniser à nouveau.
+EbStillOnPonto = Comptes Dolibarr encore liés à Ponto
+EbStillOnPontoHelp = Ces comptes portent encore un identifiant de l'ancien fournisseur Ponto et ne se synchronisent plus. Liez-les à un compte Enable Banking ci-dessus ou déliez-les.
+EbPontoKeyTitle = Restes de Ponto
+EbPontoKeyHelp = Des réglages de l'ancien fournisseur Ponto (clé du relais Wiwit, mode, tâche horaire) sont encore enregistrés. Ils ne servent plus : supprimez-les.
+EbPontoKeyDelete = Supprimer les réglages Ponto
+EbPontoKeyConfirm = Supprimer définitivement la clé API Wiwit et les réglages Ponto ?
+EbPontoKeyDeleted = Réglages Ponto supprimés
+
+# PayPal
+PpIntro = Le compte PayPal passe par le même lettrage que la banque. Chaque transaction donne son montant brut et, à part, ses frais PayPal. Seules les opérations dans la devise du compte Dolibarr sont importées : un paiement en devise étrangère arrive par sa conversion, libellée avec le tiers et l'objet du paiement.
+PpCredentials = Identifiants API (developer.paypal.com, application avec la permission « Transaction Search »)
+PpSecretKept = enregistré (laisser vide pour le garder)
+PpImportCredentials = Reprendre les identifiants de PayPal Sync
+PpCredentialsImported = Identifiants de PayPal Sync repris
+PpConnectionOk = Connexion PayPal établie : %s
+PpAccount = Compte PayPal
+PpAccountUnknown = Numéro de compte inconnu : enregistrer les identifiants puis « Tester la connexion ».
+PpAccountNumber = Compte PayPal
+PpFromDate = à partir du
+PpLinkHelp = Date vide : reprise au jour de la dernière transaction passée par PayPal Sync (à défaut, par Ponto). Les transactions déjà passées par PayPal Sync ne sont jamais réimportées, et la synchro automatique de PayPal Sync est arrêtée.
+PpAccountLinked = Compte PayPal lié. La synchro automatique de PayPal Sync est arrêtée.
+PpHistoryDays = %s derniers jours
+PpFees = Frais PayPal
+PpFeesHelp = Les frais arrivent en opérations « Frais PayPal … ». Une règle automatique les passe en charge.
+PpFeeRuleExists = Règle des frais :
+PpCreateFeeRule = Créer la règle des frais
+PpFeeRuleCreated = Règle des frais PayPal créée
+PpFeeRuleLabel = Frais PayPal
+PpFeeRuleDescription = Frais prélevés par PayPal sur chaque transaction, passés en charge
+PpPaypalSyncStillEnabled = Le module PayPal Sync est encore activé. Sa synchro automatique est arrêtée, mais son bouton « Synchroniser » écrirait les mêmes transactions une seconde fois : désactivez le module (son historique reste en base).
+PpSyncNow = Synchroniser PayPal
+
+# Stripe
+StIntro = Le solde Stripe passe par le même lettrage que la banque. Chaque paiement donne son montant brut et, à part, ses frais Stripe. Les versements vers la banque deviennent des virements internes avec le compte qui les reçoit.
+StCredentials = Clé API (dashboard.stripe.com › Développeurs › Clés API › clé limitée)
+StApiKey = Clé limitée
+StApiKeyHelp = Clé limitée en lecture : « Balance » (indispensable), « Charges », « Payouts » et « Checkout Sessions » (nom du client, détail des versements, produit vendu). Elle est enregistrée chiffrée.
+StKeyInvalid = Ce n'est pas une clé Stripe (rk_live_…, rk_test_…, sk_…)
+StSecretKeyWarning = Clé secrète complète enregistrée : elle permet aussi d'encaisser et de rembourser. Préférez une clé limitée en lecture.
+StPayoutAccount = Compte qui reçoit les versements
+StPayoutAuto = Automatique
+StPayoutAutoIs = (actuellement %s)
+StPayoutHelp = Automatique : le seul compte bancaire synchronisé par Enable Banking. Les versements Stripe portent son IBAN pour être rapprochés de leur arrivée.
+StConnectionOk = Connexion Stripe établie : %s, solde %s
+StMissingPermissions = Permissions de lecture absentes de la clé : %s. Les opérations arrivent quand même, avec des libellés moins détaillés.
+StAccount = Compte Dolibarr
+StAllHistory = tout l'historique
+StCreateAccount = Créer le compte bancaire et le lier
+StCreateAccountHelp = Crée un compte bancaire Dolibarr « Stripe » (même journal que PayPal) et, s'il manque, le compte comptable au plan. Date vide : tout l'historique Stripe est importé, le solde Dolibarr part donc du même solde que Stripe.
+StOrLinkExisting = ou lier un compte existant :
+StAccountComment = Solde Stripe, synchronisé par WiwitBankSync
+StAccountCreated = Compte %s créé et lié à Stripe
+StAccountLinked = Compte Stripe lié
+StFees = Frais Stripe
+StFeesHelp = Les frais arrivent en opérations « Frais Stripe … » (commission de chaque paiement, frais de litige, frais facturés par Stripe). Une règle automatique les passe en charge.
+StFeeRuleCreated = Règle des frais Stripe créée
+StFeeRuleLabel = Frais Stripe
+StFeeRuleDescription = Frais prélevés par Stripe, passés en charge
+StSyncNow = Synchroniser Stripe

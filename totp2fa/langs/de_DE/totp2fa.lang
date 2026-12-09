@@ -1,0 +1,240 @@
+# Module
+Module500200Name=TOTP 2FA
+Module500200Desc=Zwei-Faktor-Authentifizierung mit TOTP (RFC 6238)
+
+# Permissions
+Permission500201=TOTP 2FA-Einstellungen verwalten
+
+# Menu
+TOTP2FA=TOTP 2FA
+
+# Module Configuration
+ModuleSetup=Moduleinrichtung
+TOTP2FASetup=TOTP 2FA Konfiguration
+TOTP2FADescription=Zwei-Faktor-Authentifizierung für erhöhte Sicherheit
+ModuleIsActive=Modul ist aktiv
+Users2FAEnabled=Benutzer mit 2FA
+TotalUsers=Benutzer gesamt
+
+# 2FA Settings
+TwoFactorAuthentication=Zwei-Faktor-Authentifizierung
+TwoFactorAuth=2FA
+Enable2FA=2FA aktivieren
+Disable2FA=2FA deaktivieren
+2FAEnabled=2FA aktiviert
+2FADisabled=2FA deaktiviert
+2FAStatus=2FA Status
+Enabled=Aktiviert
+Disabled=Deaktiviert
+
+# Setup Process
+SetupYour2FA=Richten Sie Ihre Zwei-Faktor-Authentifizierung ein
+ScanQRCode=QR-Code scannen
+ScanQRCodeWithAuthApp=Scannen Sie diesen QR-Code mit Ihrer Authenticator-App
+CannotScanQRCode=Können Sie den QR-Code nicht scannen?
+ManualEntry=Manuelle Eingabe
+Secret=Geheimnis
+EnterThisSecretInYourApp=Geben Sie dieses Geheimnis in Ihrer Authenticator-App ein
+VerifyAndEnable=Verifizieren und aktivieren
+
+# QR Code
+QRCode=QR-Code
+DisplayQRCode=QR-Code anzeigen
+HideQRCode=QR-Code ausblenden
+
+# Codes
+EnterVerificationCode=Verifizierungscode eingeben
+Enter6DigitCode=6-stelligen Code eingeben
+EnterCodeFromApp=Code aus Ihrer Authenticator-App eingeben
+VerificationCode=Verifizierungscode
+Code=Code
+Verify=Verifizieren
+VerifyCode=Code überprüfen
+
+# Backup Codes
+BackupCodes=Notfall-Codes
+BackupCodesGenerated=Notfall-Codes generiert
+DownloadBackupCodes=Notfall-Codes herunterladen
+SaveBackupCodes=Speichern Sie diese Codes an einem sicheren Ort
+BackupCodesInfo=Diese Codes können nur einmal verwendet werden. Bewahren Sie sie sicher auf.
+UseBackupCode=Notfall-Code verwenden
+BackupCodeUsed=Notfall-Code verwendet
+RemainingBackupCodes=Verbleibende Notfall-Codes
+
+# Actions
+Continue=Weiter
+RegenerateSecret=Geheimnis neu generieren
+RegenerateBackupCodes=Notfall-Codes neu generieren
+ConfirmRegenerate=Sind Sie sicher? Ihr aktuelles Geheimnis wird ungültig.
+SecretRegenerated=Geheimnis wurde neu generiert
+
+# Messages
+2FAEnabledSuccess=Zwei-Faktor-Authentifizierung erfolgreich aktiviert
+2FADisabledSuccess=Zwei-Faktor-Authentifizierung deaktiviert
+CodeVerifiedSuccess=Code erfolgreich verifiziert
+InvalidCode=Ungültiger Code
+CodeAlreadyUsed=Dieser Code wurde bereits verwendet
+TooManyAttempts=Zu viele Fehlversuche. Bitte warten Sie vor erneutem Versuch.
+PleaseEnterCode=Bitte geben Sie einen Code ein
+2FARequired=Zwei-Faktor-Authentifizierung erforderlich
+PleaseEnter2FACode=Bitte geben Sie Ihren 2FA-Code ein
+
+# Authenticator Apps
+AuthenticatorApp=Authenticator-App
+CompatibleApps=Kompatible Apps
+GoogleAuthenticator=Google Authenticator
+ApplePasswords=Apple Passwörter (iOS 15+)
+MicrosoftAuthenticator=Microsoft Authenticator
+Authy=Authy
+OtherTOTPApps=Andere TOTP-Apps (RFC 6238)
+
+# Security
+SecuritySettings=Sicherheitseinstellungen
+EnhancedSecurity=Erhöhte Sicherheit
+ProtectYourAccount=Schützen Sie Ihr Konto
+2FAExplanation=Zwei-Faktor-Authentifizierung fügt eine zusätzliche Sicherheitsebene zu Ihrem Konto hinzu. Nach der Anmeldung mit Ihrem Passwort müssen Sie einen 6-stelligen Code eingeben, der von Ihrer Authenticator-App generiert wird.
+WhyUse2FA=Warum 2FA verwenden?
+2FABenefit1=Schützt vor Passwortdiebstahl
+2FABenefit2=Verhindert unbefugten Zugriff
+2FABenefit3=Entspricht Sicherheitsstandards
+2FABenefit4=Einfach einzurichten und zu verwenden
+
+# Errors
+Error2FANotEnabled=2FA ist für diesen Benutzer nicht aktiviert
+Error2FAAlreadyEnabled=2FA ist bereits aktiviert
+ErrorGeneratingSecret=Fehler beim Generieren des Geheimnisses
+ErrorSavingSettings=Fehler beim Speichern der Einstellungen
+ErrorVerifyingCode=Fehler beim Überprüfen des Codes
+ErrorLoadingSettings=Fehler beim Laden der Einstellungen
+
+# Help
+2FAHelp=Hilfe zur Zwei-Faktor-Authentifizierung
+HowToSetup2FA=Wie richte ich 2FA ein?
+Step1=Schritt 1: Installieren Sie eine Authenticator-App
+Step2=Schritt 2: Scannen Sie den QR-Code
+Step3=Schritt 3: Geben Sie den 6-stelligen Code ein
+Step4=Schritt 4: Speichern Sie Ihre Notfall-Codes
+WhatIfLosePhone=Was passiert, wenn ich mein Telefon verliere?
+UsePrintedBackupCodes=Verwenden Sie einen Ihrer ausgedruckten Notfall-Codes
+ContactAdministrator=Kontaktieren Sie Ihren Administrator für Unterstützung
+
+# Time
+RemainingTime=Verbleibende Zeit
+CodeExpiresIn=Code läuft ab in
+Seconds=Sekunden
+
+# Admin
+ForceUserDisable2FA=2FA für Benutzer deaktivieren (Notfall)
+AdminCanDisable2FA=Als Administrator können Sie 2FA für Benutzer in Notfällen deaktivieren
+ConfirmDisable2FAForUser=2FA für diesen Benutzer wirklich deaktivieren?
+2FADisabledByAdmin=2FA wurde vom Administrator deaktiviert
+ViewUser2FAStatus=2FA-Status der Benutzer anzeigen
+
+# Email Notifications
+Email2FAEnabled=Zwei-Faktor-Authentifizierung aktiviert
+Email2FAEnabledSubject=2FA wurde für Ihr Konto aktiviert
+Email2FAEnabledBody=Hallo %s,\n\ndie Zwei-Faktor-Authentifizierung wurde soeben für Ihr Konto aktiviert.\n\nWenn Sie diese Änderung nicht vorgenommen haben, kontaktieren Sie bitte umgehend Ihren Administrator.\n\nMit freundlichen Grüßen
+Email2FADisabled=Zwei-Faktor-Authentifizierung deaktiviert
+Email2FADisabledSubject=2FA wurde für Ihr Konto deaktiviert
+Email2FADisabledBody=Hallo %s,\n\ndie Zwei-Faktor-Authentifizierung wurde für Ihr Konto deaktiviert.\n\nWenn Sie diese Änderung nicht vorgenommen haben, kontaktieren Sie bitte umgehend Ihren Administrator.\n\nMit freundlichen Grüßen
+Email2FAFailedAttempts=Mehrere fehlgeschlagene 2FA-Versuche
+Email2FAFailedAttemptsSubject=Sicherheitswarnung: Fehlgeschlagene 2FA-Versuche
+Email2FAFailedAttemptsBody=Hallo %s,\n\nes wurden %d fehlgeschlagene Versuche registriert, sich mit Ihrem Konto anzumelden.\n\nIP-Adresse: %s\nZeitpunkt: %s\n\nWenn Sie diese Anmeldeversuche nicht unternommen haben, ändern Sie bitte umgehend Ihr Passwort.\n\nMit freundlichen Grüßen
+
+# Activity Log
+ActivityLog=Aktivitätsprotokoll
+Activity2FAEnabled=2FA aktiviert
+Activity2FADisabled=2FA deaktiviert
+Activity2FALoginSuccess=Erfolgreicher 2FA-Login
+Activity2FALoginFailed=Fehlgeschlagener 2FA-Login
+ActivityBackupCodeUsed=Notfall-Code verwendet
+ActivitySecretRegenerated=Geheimnis neu generiert
+NoActivityLog=Keine Aktivitäten protokolliert
+Filters=Filter
+IPAddress=IP-Adresse
+Details=Details
+
+# Trusted Devices
+TrustedDeviceSettings=Vertrauenswürdige Geräte
+EnableTrustedDevices=Vertrauenswürdige Geräte aktivieren
+TrustDeviceForDays=Gerät vertrauen für
+TrustedDeviceDescription=Wenn aktiviert, können Benutzer ihr Gerät als "vertrauenswürdig" markieren. Für die eingestellte Anzahl an Tagen wird keine erneute 2FA-Code-Eingabe benötigt.
+TrustThisDevice=Diesem Gerät vertrauen
+ActiveTrustedDevices=Aktive vertrauenswürdige Geräte
+ClearExpired=Abgelaufene löschen
+ClearAll=Alle löschen
+ConfirmClearExpired=Wirklich alle abgelaufenen vertrauenswürdigen Geräte löschen?
+ConfirmClearAllTrusted=Wirklich ALLE vertrauenswürdigen Geräte löschen? Alle Benutzer müssen sich erneut mit 2FA verifizieren.
+ExpiredDevicesCleared=Abgelaufene Geräte wurden gelöscht
+AllTrustedDevicesCleared=Alle vertrauenswürdigen Geräte wurden gelöscht
+Days=Tage
+ValidUntil=Gültig bis
+LastUsed=Zuletzt verwendet
+Device=Gerät
+
+# Trust Renewal (v1.3)
+DeviceTrusted=Gerät ist vertrauenswürdig
+DeviceTrustedInfo=Dieses Gerät ist noch %s Tage vertrauenswürdig. Code eingeben um zu verlängern.
+Skip=Überspringen
+SkipAndContinue=Überspringen
+TrustPeriodRenewed=Vertrauenszeitraum wurde auf %s Tage verlängert
+EnterCodeToRenew=Code eingeben um Vertrauenszeitraum zu verlängern
+
+# IP Management (v1.4)
+IPManagement=IP-Verwaltung
+IPBlocked=Diese IP-Adresse ist blockiert
+IPUnblocked=IP-Adresse wurde entsperrt
+LoginAttempts=Anmeldeversuche
+IPBlacklist=IP-Blacklist
+Statistics=Statistiken
+LoginSuccess=Erfolgreicher Login
+Failed2FA=Fehlgeschlagene 2FA
+FailedPassword=Falsches Passwort
+BlockedAttempt=Blockierter Versuch
+BlockIP=IP blockieren
+BlockNewIP=Neue IP blockieren
+Unblock=Entsperren
+ConfirmBlockIP=Diese IP-Adresse wirklich blockieren?
+ConfirmDelete=Diesen Eintrag wirklich löschen?
+Duration=Dauer
+Permanent=Dauerhaft
+Day=Tag
+BlockedBy=Blockiert von
+BlockedOn=Blockiert am
+ExpiresOn=Läuft ab am
+Active=Aktiv
+Inactive=Inaktiv
+NoBlockedIPs=Keine blockierten IPs
+NoRecordsFound=Keine Einträge gefunden
+Browser=Browser
+Type=Typ
+Username=Benutzername
+Optional=Optional
+Reason=Grund
+Block=Blockieren
+PurgeOlderThan=Löschen älter als
+Purge=Löschen
+ConfirmPurge=Alte Einträge wirklich löschen?
+RecordsDeleted=%d Einträge gelöscht
+RecordDeleted=Eintrag gelöscht
+LoginStatistics=Login-Statistiken
+AttemptsToday=Versuche heute
+SuccessfulLoginsToday=Erfolgreiche Logins heute
+Failed2FAToday=Fehlgeschlagene 2FA heute
+BlockedAttemptsToday=Blockierte Versuche heute
+ActiveBlockedIPs=Aktive blockierte IPs
+TopFailedIPs7Days=Top fehlgeschlagene IPs (letzte 7 Tage)
+FailedAttempts=Fehlgeschlagene Versuche
+MultipleFailedAttempts=Mehrere fehlgeschlagene Versuche
+NoFailedAttempts=Keine fehlgeschlagenen Versuche
+EncryptionKeyTitle=Verschlüsselung der 2FA-Geheimnisse
+EncryptionKeyOk=Zufälliger Schlüssel konfiguriert, alle Geheimnisse sind mit AES-256-GCM verschlüsselt.
+EncryptionKeyMissing=Es ist kein eigener Schlüssel konfiguriert (Fallback: aus Datenbank-Zugangsdaten abgeleitet). Bitte einen zufälligen Schlüssel erzeugen.
+EncryptionLegacySecrets=%s Geheimnis(se) liegen noch im alten Format (AES-CBC ohne Authentifizierung) und sollten migriert werden.
+EncryptionMigrateButton=Schlüssel erzeugen und Geheimnisse migrieren
+EncryptionMigrated=Migriert: %s, bereits aktuell: %s, fehlgeschlagen: %s
+ApiLoginTitle=REST-API-Login (Passwort)
+ApiLoginDisabled=Der Passwort-Login der REST-API ist gesperrt. Zugriff nur über persönliche API-Schlüssel (kein Umgehen der 2FA per Passwort).
+ApiLoginEnabledWarning=Der REST-API-Login (/login) akzeptiert Benutzername und Passwort ohne 2FA-Code und umgeht damit die Zwei-Faktor-Authentifizierung.
+ApiLoginDisable=Passwort-Login der API sperren
+ApiLoginEnable=Passwort-Login der API wieder erlauben
